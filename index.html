@@ -1,605 +1,604 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- NEW META PIXEL CODE - Pixel ID: 1587408019442714 -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+            n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t,s)}(window, document,'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1587408019442714');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+                   src="https://www.facebook.com/tr?id=1587408019442714&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- END META PIXEL CODE -->
 
-<!-- NEW META PIXEL CODE - Pixel ID: 1328426452697437 -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1328426452697437');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1328426452697437&ev=PageView&noscript=1"
-/></noscript>
-<!-- END META PIXEL CODE -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+    <title>Join Telegram Channel</title>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{box-sizing:border-box;}
 
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+        body{
+            margin:0;
+            overflow-x:hidden;
+            font-family:'Segoe UI','Noto Sans Devanagari',sans-serif;
+            background:#0b1220;
+            color:#e6edf3;
+            text-align:center;
+        }
 
-<title>Join Telegram Channel</title>
+        .container{
+            width:100%;
+            max-width:480px;
+            margin:auto;
+        }
 
-<style>
-*{box-sizing:border-box;}
+        .header{
+            display:flex;
+            align-items:center;
+            padding:8px;
+            font-size:12px;
+        }
 
-body{
-  margin:0;
-  overflow-x:hidden;
-  font-family:'Segoe UI','Noto Sans Devanagari',sans-serif;
-  background:#0b1220;
-  color:#e6edf3;
-  text-align:center;
-}
+        .live{
+            color:#ff4d4d;
+            font-weight:bold;
+            animation:blink 1s infinite;
+            margin-right:6px;
+        }
+        @keyframes blink{50%{opacity:0.4;}}
 
-/* CONTAINER */
-.container{
-  width:100%;
-  max-width:480px;
-  margin:auto;
-}
+        .market{
+            overflow:hidden;
+            flex:1;
+        }
 
-/* HEADER */
-.header{
-  display:flex;
-  align-items:center;
-  padding:8px;
-  font-size:12px;
-}
+        .ticker{
+            display:flex;
+            width:max-content;
+            animation:tickerMove 20s linear infinite;
+        }
 
-/* LIVE */
-.live{
-  color:#ff4d4d;
-  font-weight:bold;
-  animation:blink 1s infinite;
-  margin-right:6px;
-}
-@keyframes blink{50%{opacity:0.4;}}
+        .ticker span{
+            white-space:nowrap;
+            padding-right:40px;
+        }
 
-/* MARKET */
-.market{
-  overflow:hidden;
-  flex:1;
-}
+        @keyframes tickerMove{
+            from{transform:translateX(0);}
+            to{transform:translateX(-50%);}
+        }
 
-.ticker{
-  display:flex;
-  width:max-content;
-  animation:tickerMove 20s linear infinite;
-}
+        .watch{
+            color:#00e676;
+            margin-left:6px;
+        }
 
-.ticker span{
-  white-space:nowrap;
-  padding-right:40px;
-}
+        .profile{
+            margin-top:20px;
+            position:relative;
+            display:inline-block;
+        }
 
-@keyframes tickerMove{
-  from{transform:translateX(0);}
-  to{transform:translateX(-50%);}
-}
+        .profile img{
+            width:110px;
+            height:110px;
+            border-radius:50%;
+            border:3px solid #0A66C2;
+            box-shadow:0 0 20px rgba(10,102,194,0.6);
+        }
 
-/* WATCH */
-.watch{
-  color:#00e676;
-  margin-left:6px;
-}
+        .verified{
+            position:absolute;
+            bottom:5px;
+            right:5px;
+            width:30px;
+            height:30px;
+        }
 
-/* PROFILE */
-.profile{
-  margin-top:20px;
-  position:relative;
-  display:inline-block;
-}
+        .title{
+            font-size:26px;
+            font-weight:700;
+            color:#00AEEF;
+            text-shadow:0 0 10px rgba(0,174,239,0.5);
+            margin-top:10px;
+        }
 
-.profile img{
-  width:110px;
-  height:110px;
-  border-radius:50%;
-  border:3px solid #0A66C2;
-  box-shadow:0 0 20px rgba(10,102,194,0.6);
-}
+        .sub{
+            font-size:14px;
+            color:#9fb3c8;
+        }
 
-/* VERIFIED */
-.verified{
-  position:absolute;
-  bottom:5px;
-  right:5px;
-  width:30px;
-  height:30px;
-}
+        .stats{
+            font-size:15px;
+            margin:12px;
+            font-weight:bold;
+        }
 
-/* TITLE */
-.title{
-  font-size:26px;
-  font-weight:700;
-  color:#00AEEF;
-  text-shadow:0 0 10px rgba(0,174,239,0.5);
-  margin-top:10px;
-}
+        .desc{
+            font-size:15px;
+            padding:0 18px;
+            line-height:1.8;
+            color:#dce3ea;
+        }
 
-.sub{
-  font-size:14px;
-  color:#9fb3c8;
-}
+        .highlight{
+            color:#00AEEF;
+            font-weight:700;
+        }
 
-/* STATS */
-.stats{
-  font-size:15px;
-  margin:12px;
-  font-weight:bold;
-}
+        .tags{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:8px;
+            margin:15px;
+        }
 
-/* DESC */
-.desc{
-  font-size:15px;
-  padding:0 18px;
-  line-height:1.8;
-  color:#dce3ea;
-}
+        .tag{
+            border:1px solid #0A66C2;
+            padding:7px 14px;
+            border-radius:20px;
+            font-size:12px;
+            color:#00AEEF;
+        }
 
-.highlight{
-  color:#00AEEF;
-  font-weight:700;
-}
+        .box-container{
+            display:flex;
+            gap:8px;
+            padding:0 10px;
+            margin:15px 0;
+        }
 
-/* TAGS */
-.tags{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:8px;
-  margin:15px;
-}
+        .box{
+            flex:1;
+            padding:12px;
+            font-size:12px;
+            border-radius:10px;
+            background:#111a2b;
+            border:1px solid #0A66C2;
+        }
 
-.tag{
-  border:1px solid #0A66C2;
-  padding:7px 14px;
-  border-radius:20px;
-  font-size:12px;
-  color:#00AEEF;
-}
+        .cta{
+            padding:0 10px;
+        }
 
-/* BOX */
-.box-container{
-  display:flex;
-  gap:8px;
-  padding:0 10px;
-  margin:15px 0;
-}
+        .cta button{
+            width:100%;
+            padding:16px;
+            font-size:16px;
+            border-radius:10px;
+            border:none;
+            background:linear-gradient(45deg,#0A66C2,#00AEEF);
+            color:white;
+            font-weight:bold;
+            animation:glowBtn 1.5s infinite alternate;
+            cursor:pointer;
+            margin-top:8px;
+        }
 
-.box{
-  flex:1;
-  padding:12px;
-  font-size:12px;
-  border-radius:10px;
-  background:#111a2b;
-  border:1px solid #0A66C2;
-}
+        @keyframes glowBtn{
+            from{box-shadow:0 0 10px #0A66C2;}
+            to{box-shadow:0 0 30px #00AEEF;}
+        }
 
-/* CTA BUTTONS */
-.cta{
-  padding:0 10px;
-}
+        .cta button:hover{
+            transform:scale(1.02);
+        }
 
-.cta button{
-  width:100%;
-  padding:16px;
-  font-size:16px;
-  border-radius:10px;
-  border:none;
-  background:linear-gradient(45deg,#0A66C2,#00AEEF);
-  color:white;
-  font-weight:bold;
-  animation:glowBtn 1.5s infinite alternate;
-  cursor:pointer;
-  margin-top:8px;
-}
+        .trust{
+            margin:15px;
+            font-size:13px;
+            color:#b8c7d9;
+        }
 
-@keyframes glowBtn{
-  from{box-shadow:0 0 10px #0A66C2;}
-  to{box-shadow:0 0 30px #00AEEF;}
-}
+        .popup{
+            position:fixed;
+            bottom:20px;
+            left:10px;
+            background:#111a2b;
+            padding:10px 14px;
+            border-radius:8px;
+            font-size:12px;
+            box-shadow:0 0 10px #000;
+            display:none;
+            border:1px solid #0A66C2;
+        }
 
-.cta button:hover{
-  transform:scale(1.02);
-}
+        .disclaimer{
+            font-size:11px;
+            color:#8a9bb0;
+            padding:12px;
+        }
 
-/* TRUST */
-.trust{
-  margin:15px;
-  font-size:13px;
-  color:#b8c7d9;
-}
+        @media(min-width:768px){
+            .container{
+                margin-top:30px;
+                margin-bottom:30px;
+                border-radius:14px;
+                box-shadow:0 0 40px rgba(0,0,0,0.6);
+                overflow:hidden;
+            }
+        }
 
-/* POPUP */
-.popup{
-  position:fixed;
-  bottom:20px;
-  left:10px;
-  background:#111a2b;
-  padding:10px 14px;
-  border-radius:8px;
-  font-size:12px;
-  box-shadow:0 0 10px #000;
-  display:none;
-  border:1px solid #0A66C2;
-}
-
-/* DISCLAIMER */
-.disclaimer{
-  font-size:11px;
-  color:#8a9bb0;
-  padding:12px;
-}
-
-/* PC ONLY IMPROVEMENT */
-@media(min-width:768px){
-  .container{
-    margin-top:30px;
-    margin-bottom:30px;
-    border-radius:14px;
-    box-shadow:0 0 40px rgba(0,0,0,0.6);
-    overflow:hidden;
-  }
-}
-
-.toast-msg {
-  position: fixed;
-  bottom: 80px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: linear-gradient(45deg, #0A66C2, #00AEEF);
-  color: white;
-  padding: 10px 20px;
-  border-radius: 50px;
-  font-size: 13px;
-  font-weight: 700;
-  z-index: 1000;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  pointer-events: none;
-  white-space: nowrap;
-}
-.toast-msg.show {
-  opacity: 1;
-}
-</style>
+        .toast-msg {
+            position: fixed;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(45deg, #0A66C2, #00AEEF);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 700;
+            z-index: 1000;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+            white-space: nowrap;
+        }
+        .toast-msg.show {
+            opacity: 1;
+        }
+    </style>
 </head>
 <body>
 
 <div class="container">
 
-<!-- HEADER -->
-<div class="header">
-  <div class="live">🔴 LIVE</div>
-
-  <div class="market">
-    <div class="ticker">
-      <span id="marketData"></span>
-      <span id="marketDataClone"></span>
+    <!-- HEADER -->
+    <div class="header">
+        <div class="live">🔴 LIVE</div>
+        <div class="market">
+            <div class="ticker">
+                <span id="marketData"></span>
+                <span id="marketDataClone"></span>
+            </div>
+        </div>
+        <div class="watch">👀 <span id="watchCount">1247</span></div>
     </div>
-  </div>
 
-  <div class="watch">👀 <span id="watchCount">1247</span></div>
-</div>
+    <!-- PROFILE -->
+    <div class="profile">
+        <img src="https://telegram-ads.riyazshaikh.com/wp-content/uploads/2025/08/pankaj-image-2.jpg" alt="Pankaj Bhardwaj">
+        <svg class="verified" viewBox="0 0 24 24">
+            <defs>
+                <linearGradient id="badgeGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#00c6ff"/>
+                    <stop offset="100%" stop-color="#0072ff"/>
+                </linearGradient>
+            </defs>
+            <circle cx="12" cy="12" r="11" fill="none" stroke="#00AEEF" stroke-width="2" opacity="0.6"/>
+            <circle cx="12" cy="12" r="9" fill="url(#badgeGrad)"/>
+            <path d="M7 12l3 3 7-7" stroke="#fff" stroke-width="2.2" fill="none"/>
+        </svg>
+    </div>
 
-<!-- PROFILE -->
-<div class="profile">
-  <img src="https://telegram-ads.riyazshaikh.com/wp-content/uploads/2025/08/pankaj-image-2.jpg">
+    <!-- TITLE -->
+    <div class="title">PANKAJ BHARDWAJ</div>
+    <div class="sub">OFFICIAL TRADING CHANNEL</div>
 
-  <svg class="verified" viewBox="0 0 24 24">
-    <defs>
-      <linearGradient id="badgeGrad" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#00c6ff"/>
-        <stop offset="100%" stop-color="#0072ff"/>
-      </linearGradient>
-    </defs>
-    <circle cx="12" cy="12" r="11" fill="none" stroke="#00AEEF" stroke-width="2" opacity="0.6"/>
-    <circle cx="12" cy="12" r="9" fill="url(#badgeGrad)"/>
-    <path d="M7 12l3 3 7-7" stroke="#fff" stroke-width="2.2" fill="none"/>
-  </svg>
-</div>
+    <!-- BUTTON 1 - BELOW NAME -->
+    <div class="cta" style="margin-top:12px;">
+        <button id="joinBtn1" data-position="below_name">🚀 JOIN CHANNEL — IT'S FREE</button>
+    </div>
 
-<!-- TITLE -->
-<div class="title">PANKAJ BHARDWAJ</div>
-<div class="sub">OFFICIAL TRADING CHANNEL</div>
+    <!-- STATS -->
+    <div class="stats">
+        👥 <b>10,584+ Members</b> | 📊 Market Insights
+    </div>
 
-<!-- BUTTON 1 - BELOW NAME -->
-<div class="cta" style="margin-top:12px;">
-  <button id="joinBtn1" data-position="below_name">🚀 JOIN CHANNEL — IT'S FREE</button>
-</div>
+    <!-- DESC -->
+    <div class="desc">
+        📊 <span class="highlight">मार्केट रिसर्च</span> और <span class="highlight">एनालिसिस</span> आधारित अपडेट <br>
+        💼 केवल <span class="highlight">एजुकेशनल उद्देश्य</span> <br>
+        ⚡ <span class="highlight">रिस्क मैनेजमेंट</span> आवश्यक
+    </div>
 
-<!-- STATS -->
-<div class="stats">
-  👥 <b>10,584+ Members</b> | 📊 Market Insights
-</div>
+    <!-- TAGS -->
+    <div class="tags">
+        <div class="tag">📊 STOCKS</div>
+        <div class="tag">📉 INDEX</div>
+        <div class="tag">💹 F&O</div>
+        <div class="tag">🪙 CRYPTO</div>
+    </div>
 
-<!-- DESC -->
-<div class="desc">
-  📊 <span class="highlight">मार्केट रिसर्च</span> और <span class="highlight">एनालिसिस</span> आधारित अपडेट <br>
-  💼 केवल <span class="highlight">एजुकेशनल उद्देश्य</span> <br>
-  ⚡ <span class="highlight">रिस्क मैनेजमेंट</span> आवश्यक
-</div>
+    <!-- BOX -->
+    <div class="box-container">
+        <div class="box">👥 10K+ USERS</div>
+        <div class="box">📈 DAILY UPDATES</div>
+        <div class="box">🆓 FREE ACCESS</div>
+    </div>
 
-<!-- TAGS -->
-<div class="tags">
-  <div class="tag">📊 STOCKS</div>
-  <div class="tag">📉 INDEX</div>
-  <div class="tag">💹 F&O</div>
-  <div class="tag">🪙 CRYPTO</div>
-</div>
+    <!-- BUTTON 2 - BOTTOM -->
+    <div class="cta">
+        <button id="joinBtn2" data-position="bottom">🚀 JOIN CHANNEL — IT'S FREE</button>
+    </div>
 
-<!-- BOX -->
-<div class="box-container">
-  <div class="box">👥 10K+ USERS</div>
-  <div class="box">📈 DAILY UPDATES</div>
-  <div class="box">🆓 FREE ACCESS</div>
-</div>
+    <!-- TRUST -->
+    <div class="trust">
+        🛡️ Risk Management Guidance <br>
+        📊 Daily Market Analysis <br>
+        ⚡ Timely Trade Alerts
+    </div>
 
-<!-- BUTTON 2 - BOTTOM -->
-<div class="cta">
-  <button id="joinBtn2" data-position="bottom">🚀 JOIN CHANNEL — IT'S FREE</button>
-</div>
+    <!-- POPUP -->
+    <div class="popup" id="popup"></div>
 
-<!-- TRUST -->
-<div class="trust">
-  🛡️ Risk Management Guidance <br>
-  📊 Daily Market Analysis <br>
-  ⚡ Timely Trade Alerts
-</div>
-
-<!-- POPUP -->
-<div class="popup" id="popup"></div>
-
-<!-- DISCLAIMER -->
-<div class="disclaimer">
-Disclaimer: This channel is for educational and informational purposes only.
-</div>
-
+    <!-- DISCLAIMER -->
+    <div class="disclaimer">
+        Disclaimer: This channel is for educational and informational purposes only.
+    </div>
 </div>
 
 <!-- Toast notification -->
 <div id="trackingToast" class="toast-msg">✅ Event tracked successfully!</div>
 
 <script>
-// ============================================================
-// COMPLETE TRACKING CODE - NEW PIXEL: 1328426452697437
-// TELEGRAM LINK: https://t.me/+q_eY7o8PRnhhZDBl
-// 2 BUTTONS: below_name & bottom
-// ============================================================
+    // ============================================================
+    // COMPLETE TRACKING CODE - NEW PIXEL: 1587408019442714
+    // TELEGRAM LINK: https://t.me/+q_eY7o8PRnhhZDBl
+    // 2 BUTTONS: below_name & bottom
+    // ============================================================
 
-(function() {
-    // CONFIG
-    const TELEGRAM_LINK = "https://t.me/+q_eY7o8PRnhhZDBl";
-    const PIXEL_ID = "1328426452697437";
-    const BRAND_NAME = "PANKAJ_BHARDWAJ";
+    (function() {
+        // CONFIG
+        const TELEGRAM_LINK = "https://t.me/+q_eY7o8PRnhhZDBl";
+        const PIXEL_ID = "1587408019442714";
+        const BRAND_NAME = "PANKAJ_BHARDWAJ";
 
-    // Toast helper
-    function showToast(message, duration = 1500) {
-        const toast = document.getElementById('trackingToast');
-        if (toast) {
-            toast.textContent = message || '✅ Event tracked!';
-            toast.classList.add('show');
-            setTimeout(() => toast.classList.remove('show'), duration);
-        }
-    }
-
-    // Safe fbq call
-    function safeFbq() {
-        if (typeof fbq !== 'undefined' && fbq !== null && typeof fbq === 'function') {
-            return fbq;
-        }
-        window.fbq = window.fbq || function() { console.log('[FBQ Fallback]', arguments); };
-        return window.fbq;
-    }
-
-    // Get device type
-    const deviceType = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ? 'mobile' : 'desktop';
-
-    // Track function
-    function trackJoinClick(buttonElement) {
-        const buttonText = buttonElement ? buttonElement.innerText.trim() : 'JOIN CHANNEL';
-        const buttonPosition = buttonElement ? buttonElement.getAttribute('data-position') || 'unknown' : 'unknown';
-        const eventTimestamp = new Date().toISOString();
-        const sessionId = Math.random().toString(36).substring(2, 12);
-
-        try {
-            const fbqFunc = safeFbq();
-            if (typeof fbqFunc === 'function') {
-                // Lead Event
-                fbqFunc('track', 'Lead', {
-                    content_name: `${BRAND_NAME}_Telegram_Join`,
-                    content_category: 'Telegram_Channel_Subscription',
-                    cta_text: buttonText,
-                    button_position: buttonPosition,
-                    telegram_invite_link: TELEGRAM_LINK,
-                    currency: 'INR',
-                    value: 0.01,
-                    session_id: sessionId,
-                    timestamp: eventTimestamp,
-                    pixel_id: PIXEL_ID,
-                    brand: BRAND_NAME,
-                    device: deviceType
-                });
-
-                // Subscribe Event
-                fbqFunc('track', 'Subscribe', {
-                    content_name: `${BRAND_NAME}_Official_Telegram_Channel`,
-                    status: 'subscribed',
-                    button_position: buttonPosition,
-                    channel_name: BRAND_NAME,
-                    subscription_method: 'telegram_join_link',
-                    channel_link: TELEGRAM_LINK,
-                    button_used: buttonText,
-                    pixel_id: PIXEL_ID
-                });
-
-                // Contact Event
-                fbqFunc('track', 'Contact', {
-                    contact_method: 'Telegram_Channel_Join',
-                    button_position: buttonPosition,
-                    channel_name: BRAND_NAME,
-                    brand: BRAND_NAME,
-                    pixel_id: PIXEL_ID
-                });
-
-                // CompleteRegistration Event
-                fbqFunc('track', 'CompleteRegistration', {
-                    registration_method: 'Telegram_Subscribe_Button',
-                    content_name: `${BRAND_NAME}_Official_Channel`,
-                    status: 'joined',
-                    button_position: buttonPosition,
-                    channel_owner: BRAND_NAME,
-                    niche: 'Trading_Stocks_Options',
-                    pixel_id: PIXEL_ID
-                });
-
-                // Custom Event: JoinTelegramClick
-                fbqFunc('trackCustom', 'JoinTelegramClick', {
-                    event_source: `${BRAND_NAME}_LandingPage`,
-                    button_position: buttonPosition,
-                    button_name: buttonText,
-                    url_destination: TELEGRAM_LINK,
-                    device_type: deviceType,
-                    timestamp_ms: Date.now(),
-                    brand: BRAND_NAME,
-                    pixel_id: PIXEL_ID
-                });
-
-                // Custom Event: PankajBhardwajSubscription
-                fbqFunc('trackCustom', 'PankajBhardwajSubscription', {
-                    channel_owner: 'PANKAJ_BHARDWAJ',
-                    button_position: buttonPosition,
-                    market_focus: 'NIFTY_BANKNIFTY_STOCKS_CRYPTO',
-                    language: 'Hindi_English',
-                    pixel_id: PIXEL_ID
-                });
-
-                showToast(`✅ Joined! Events tracked`, 1500);
-                console.log(`✅ Facebook Pixel Events Tracked | Pixel: ${PIXEL_ID}`);
-                console.log(`   📍 Button Position: ${buttonPosition}`);
-                console.log(`   🔗 Telegram Link: ${TELEGRAM_LINK}`);
-                console.log(`   🏷️ Brand: ${BRAND_NAME}`);
-            } else {
-                console.warn(`⚠️ Facebook Pixel not loaded. Pixel ID: ${PIXEL_ID}`);
-                showToast(`📱 Joining channel...`, 1200);
+        // Toast helper
+        function showToast(message, duration = 1500) {
+            const toast = document.getElementById('trackingToast');
+            if (toast) {
+                toast.textContent = message || '✅ Event tracked!';
+                toast.classList.add('show');
+                setTimeout(() => toast.classList.remove('show'), duration);
             }
-        } catch (err) {
-            console.error('⚠️ Error firing Facebook Pixel events:', err);
         }
 
-        // Console group
-        if (window.console && window.console.group) {
-            console.group('📊 PANKAJ BHARDWAJ - Facebook Pixel Analytics');
-            console.log(`✅ Button Clicked: ${buttonPosition}`);
-            console.log(`🎯 Pixel ID: ${PIXEL_ID}`);
-            console.log(`🔗 Telegram Invite: ${TELEGRAM_LINK}`);
-            console.log(`⏱️ Time: ${eventTimestamp}`);
-            console.log(`📱 Device: ${deviceType}`);
-            console.log(`🏷️ Brand: ${BRAND_NAME}`);
-            console.groupEnd();
-        }
-    }
-
-    // Attach tracking to a button
-    function attachTracking(buttonId, buttonName) {
-        const button = document.getElementById(buttonId);
-        if (!button) {
-            console.warn(`Button ${buttonId} not found!`);
-            return;
+        // Safe fbq call
+        function safeFbq() {
+            if (typeof fbq !== 'undefined' && fbq !== null && typeof fbq === 'function') {
+                return fbq;
+            }
+            window.fbq = window.fbq || function() { console.log('[FBQ Fallback]', arguments); };
+            return window.fbq;
         }
 
-        let isProcessing = false;
-        let lastClickTime = 0;
-        const DEBOUNCE_MS = 600;
+        // Get device type
+        const deviceType = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ? 'mobile' : 'desktop';
 
-        button.addEventListener('click', function(event) {
-            const now = Date.now();
-            if (isProcessing || (now - lastClickTime) < DEBOUNCE_MS) {
-                console.log('🛡️ Duplicate click prevented');
+        // Track function
+        function trackJoinClick(buttonElement) {
+            const buttonText = buttonElement ? buttonElement.innerText.trim() : 'JOIN CHANNEL';
+            const buttonPosition = buttonElement ? buttonElement.getAttribute('data-position') || 'unknown' : 'unknown';
+            const eventTimestamp = new Date().toISOString();
+            const sessionId = Math.random().toString(36).substring(2, 12);
+
+            try {
+                const fbqFunc = safeFbq();
+                if (typeof fbqFunc === 'function') {
+                    // Lead Event
+                    fbqFunc('track', 'Lead', {
+                        content_name: `${BRAND_NAME}_Telegram_Join`,
+                        content_category: 'Telegram_Channel_Subscription',
+                        cta_text: buttonText,
+                        button_position: buttonPosition,
+                        telegram_invite_link: TELEGRAM_LINK,
+                        currency: 'INR',
+                        value: 0.01,
+                        session_id: sessionId,
+                        timestamp: eventTimestamp,
+                        pixel_id: PIXEL_ID,
+                        brand: BRAND_NAME,
+                        device: deviceType
+                    });
+
+                    // Subscribe Event
+                    fbqFunc('track', 'Subscribe', {
+                        content_name: `${BRAND_NAME}_Official_Telegram_Channel`,
+                        status: 'subscribed',
+                        button_position: buttonPosition,
+                        channel_name: BRAND_NAME,
+                        subscription_method: 'telegram_join_link',
+                        channel_link: TELEGRAM_LINK,
+                        button_used: buttonText,
+                        pixel_id: PIXEL_ID
+                    });
+
+                    // Contact Event
+                    fbqFunc('track', 'Contact', {
+                        contact_method: 'Telegram_Channel_Join',
+                        button_position: buttonPosition,
+                        channel_name: BRAND_NAME,
+                        brand: BRAND_NAME,
+                        pixel_id: PIXEL_ID
+                    });
+
+                    // CompleteRegistration Event
+                    fbqFunc('track', 'CompleteRegistration', {
+                        registration_method: 'Telegram_Subscribe_Button',
+                        content_name: `${BRAND_NAME}_Official_Channel`,
+                        status: 'joined',
+                        button_position: buttonPosition,
+                        channel_owner: BRAND_NAME,
+                        niche: 'Trading_Stocks_Options',
+                        pixel_id: PIXEL_ID
+                    });
+
+                    // Custom Event: JoinTelegramClick
+                    fbqFunc('trackCustom', 'JoinTelegramClick', {
+                        event_source: `${BRAND_NAME}_LandingPage`,
+                        button_position: buttonPosition,
+                        button_name: buttonText,
+                        url_destination: TELEGRAM_LINK,
+                        device_type: deviceType,
+                        timestamp_ms: Date.now(),
+                        brand: BRAND_NAME,
+                        pixel_id: PIXEL_ID
+                    });
+
+                    // Custom Event: PankajBhardwajSubscription
+                    fbqFunc('trackCustom', 'PankajBhardwajSubscription', {
+                        channel_owner: 'PANKAJ_BHARDWAJ',
+                        button_position: buttonPosition,
+                        market_focus: 'NIFTY_BANKNIFTY_STOCKS_CRYPTO',
+                        language: 'Hindi_English',
+                        pixel_id: PIXEL_ID
+                    });
+
+                    showToast(`✅ Joined! Events tracked`, 1500);
+                    console.log(`✅ Facebook Pixel Events Tracked | Pixel: ${PIXEL_ID}`);
+                    console.log(`   📍 Button Position: ${buttonPosition}`);
+                    console.log(`   🔗 Telegram Link: ${TELEGRAM_LINK}`);
+                    console.log(`   🏷️ Brand: ${BRAND_NAME}`);
+                } else {
+                    console.warn(`⚠️ Facebook Pixel not loaded. Pixel ID: ${PIXEL_ID}`);
+                    showToast(`📱 Joining channel...`, 1200);
+                }
+            } catch (err) {
+                console.error('⚠️ Error firing Facebook Pixel events:', err);
+            }
+
+            // Console group
+            if (window.console && window.console.group) {
+                console.group('📊 PANKAJ BHARDWAJ - Facebook Pixel Analytics');
+                console.log(`✅ Button Clicked: ${buttonPosition}`);
+                console.log(`🎯 Pixel ID: ${PIXEL_ID}`);
+                console.log(`🔗 Telegram Invite: ${TELEGRAM_LINK}`);
+                console.log(`⏱️ Time: ${eventTimestamp}`);
+                console.log(`📱 Device: ${deviceType}`);
+                console.log(`🏷️ Brand: ${BRAND_NAME}`);
+                console.groupEnd();
+            }
+        }
+
+        // Attach tracking to a button
+        function attachTracking(buttonId, buttonName) {
+            const button = document.getElementById(buttonId);
+            if (!button) {
+                console.warn(`Button ${buttonId} not found!`);
                 return;
             }
 
-            isProcessing = true;
-            lastClickTime = now;
+            let isProcessing = false;
+            let lastClickTime = 0;
+            const DEBOUNCE_MS = 600;
 
-            // Prevent default to ensure tracking fires first
-            event.preventDefault();
+            button.addEventListener('click', function(event) {
+                const now = Date.now();
+                if (isProcessing || (now - lastClickTime) < DEBOUNCE_MS) {
+                    console.log('🛡️ Duplicate click prevented');
+                    return;
+                }
 
-            // Fire tracking
-            trackJoinClick(button);
+                isProcessing = true;
+                lastClickTime = now;
 
-            // Open Telegram link after tracking
-            setTimeout(() => {
-                window.open(TELEGRAM_LINK, '_blank');
-                isProcessing = false;
-            }, 250);
-        });
+                // Prevent default to ensure tracking fires first
+                event.preventDefault();
 
-        console.log(`✅ Tracking attached to: ${buttonName} | Pixel: ${PIXEL_ID}`);
-    }
+                // Fire tracking
+                trackJoinClick(button);
 
-    // Scroll depth tracking
-    function initScrollTracking() {
-        let scrollTracked25 = false, scrollTracked50 = false, scrollTracked75 = false;
-        window.addEventListener('scroll', function() {
-            const fbqFunc = safeFbq();
-            if (typeof fbqFunc !== 'function') return;
-            
-            const scrollPercent = (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight;
-            if (scrollPercent >= 0.25 && !scrollTracked25) {
-                scrollTracked25 = true;
-                fbqFunc('trackCustom', 'ScrollDepth', { depth_percent: 25, page: 'pankaj_bhardwaj_landing', pixel_id: PIXEL_ID, brand: BRAND_NAME });
-                console.log('📊 Scroll 25% tracked');
-            }
-            if (scrollPercent >= 0.50 && !scrollTracked50) {
-                scrollTracked50 = true;
-                fbqFunc('trackCustom', 'ScrollDepth', { depth_percent: 50, page: 'pankaj_bhardwaj_landing', pixel_id: PIXEL_ID, brand: BRAND_NAME });
-                console.log('📊 Scroll 50% tracked');
-            }
-            if (scrollPercent >= 0.75 && !scrollTracked75) {
-                scrollTracked75 = true;
-                fbqFunc('trackCustom', 'ScrollDepth', { depth_percent: 75, page: 'pankaj_bhardwaj_landing', pixel_id: PIXEL_ID, brand: BRAND_NAME });
-                console.log('📊 Scroll 75% tracked');
-            }
-        });
-    }
+                // Open Telegram link after tracking
+                setTimeout(() => {
+                    window.open(TELEGRAM_LINK, '_blank');
+                    isProcessing = false;
+                }, 250);
+            });
 
-    // Time on page tracking
-    function initTimeTracking() {
-        let sessionStart = Date.now();
-        window.addEventListener('beforeunload', function() {
-            const fbqFunc = safeFbq();
-            if (typeof fbqFunc !== 'function') return;
-            const timeSpent = Math.floor((Date.now() - sessionStart) / 1000);
-            if (timeSpent > 5) {
-                fbqFunc('trackCustom', 'TimeOnPage', {
-                    duration_seconds: timeSpent,
-                    page_type: 'Telegram_Subscribe_Official',
-                    pixel_id: PIXEL_ID,
-                    brand: BRAND_NAME
-                });
-                console.log(`⏱️ Time on page: ${timeSpent}s`);
-            }
-        });
-    }
+            console.log(`✅ Tracking attached to: ${buttonName} | Pixel: ${PIXEL_ID}`);
+        }
 
-    // Init all tracking when DOM is ready
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', function() {
+        // Scroll depth tracking
+        function initScrollTracking() {
+            let scrollTracked25 = false, scrollTracked50 = false, scrollTracked75 = false;
+            window.addEventListener('scroll', function() {
+                const fbqFunc = safeFbq();
+                if (typeof fbqFunc !== 'function') return;
+
+                const scrollPercent = (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight;
+                if (scrollPercent >= 0.25 && !scrollTracked25) {
+                    scrollTracked25 = true;
+                    fbqFunc('trackCustom', 'ScrollDepth', { depth_percent: 25, page: 'pankaj_bhardwaj_landing', pixel_id: PIXEL_ID, brand: BRAND_NAME });
+                    console.log('📊 Scroll 25% tracked');
+                }
+                if (scrollPercent >= 0.50 && !scrollTracked50) {
+                    scrollTracked50 = true;
+                    fbqFunc('trackCustom', 'ScrollDepth', { depth_percent: 50, page: 'pankaj_bhardwaj_landing', pixel_id: PIXEL_ID, brand: BRAND_NAME });
+                    console.log('📊 Scroll 50% tracked');
+                }
+                if (scrollPercent >= 0.75 && !scrollTracked75) {
+                    scrollTracked75 = true;
+                    fbqFunc('trackCustom', 'ScrollDepth', { depth_percent: 75, page: 'pankaj_bhardwaj_landing', pixel_id: PIXEL_ID, brand: BRAND_NAME });
+                    console.log('📊 Scroll 75% tracked');
+                }
+            });
+        }
+
+        // Time on page tracking
+        function initTimeTracking() {
+            let sessionStart = Date.now();
+            window.addEventListener('beforeunload', function() {
+                const fbqFunc = safeFbq();
+                if (typeof fbqFunc !== 'function') return;
+                const timeSpent = Math.floor((Date.now() - sessionStart) / 1000);
+                if (timeSpent > 5) {
+                    fbqFunc('trackCustom', 'TimeOnPage', {
+                        duration_seconds: timeSpent,
+                        page_type: 'Telegram_Subscribe_Official',
+                        pixel_id: PIXEL_ID,
+                        brand: BRAND_NAME
+                    });
+                    console.log(`⏱️ Time on page: ${timeSpent}s`);
+                }
+            });
+        }
+
+        // Init all tracking when DOM is ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', function() {
+                attachTracking('joinBtn1', 'Button 1 (Below Name)');
+                attachTracking('joinBtn2', 'Button 2 (Bottom)');
+                initScrollTracking();
+                initTimeTracking();
+
+                const fbqFunc = safeFbq();
+                if (typeof fbqFunc === 'function') {
+                    fbqFunc('track', 'PageView', {
+                        page_engagement: 'full_landing_page',
+                        tg_invite_displayed: TELEGRAM_LINK,
+                        page_language: 'hindi_english',
+                        brand: BRAND_NAME,
+                        pixel_id: PIXEL_ID,
+                        buttons_count: 2
+                    });
+                    console.log(`📄 Enhanced PageView tracked | Pixel ID: ${PIXEL_ID}`);
+                    console.log(`🔥 PANKAJ BHARDWAJ | 2 BUTTONS TRACKING ACTIVE 🔥`);
+                    console.log(`✅ NEW Pixel ID: ${PIXEL_ID}`);
+                    console.log(`✅ NEW Telegram Channel: ${TELEGRAM_LINK}`);
+                    console.log(`✅ Button 1: Below Name | Button 2: Bottom`);
+                }
+            });
+        } else {
             attachTracking('joinBtn1', 'Button 1 (Below Name)');
             attachTracking('joinBtn2', 'Button 2 (Bottom)');
             initScrollTracking();
             initTimeTracking();
-            
+
             const fbqFunc = safeFbq();
             if (typeof fbqFunc === 'function') {
                 fbqFunc('track', 'PageView', {
@@ -616,78 +615,55 @@ Disclaimer: This channel is for educational and informational purposes only.
                 console.log(`✅ NEW Telegram Channel: ${TELEGRAM_LINK}`);
                 console.log(`✅ Button 1: Below Name | Button 2: Bottom`);
             }
-        });
-    } else {
-        attachTracking('joinBtn1', 'Button 1 (Below Name)');
-        attachTracking('joinBtn2', 'Button 2 (Bottom)');
-        initScrollTracking();
-        initTimeTracking();
-        
-        const fbqFunc = safeFbq();
-        if (typeof fbqFunc === 'function') {
-            fbqFunc('track', 'PageView', {
-                page_engagement: 'full_landing_page',
-                tg_invite_displayed: TELEGRAM_LINK,
-                page_language: 'hindi_english',
-                brand: BRAND_NAME,
-                pixel_id: PIXEL_ID,
-                buttons_count: 2
-            });
-            console.log(`📄 Enhanced PageView tracked | Pixel ID: ${PIXEL_ID}`);
-            console.log(`🔥 PANKAJ BHARDWAJ | 2 BUTTONS TRACKING ACTIVE 🔥`);
-            console.log(`✅ NEW Pixel ID: ${PIXEL_ID}`);
-            console.log(`✅ NEW Telegram Channel: ${TELEGRAM_LINK}`);
-            console.log(`✅ Button 1: Below Name | Button 2: Bottom`);
         }
+
+    })();
+
+    // ============================================================
+    // ORIGINAL JS (market ticker, watch count, popup)
+    // ============================================================
+
+    function updateMarket(){
+        let items=["NIFTY","BANKNIFTY","BTC"];
+        let text="";
+        items.forEach(i=>{
+            let change=(Math.random()*1-0.5).toFixed(2);
+            let up=change>0;
+            text+=`${i} <span style="color:${up?'#00ff88':'#ff4d4d'}">${up?'▲':'▼'} ${Math.abs(change)}%</span> | `;
+        });
+        document.getElementById("marketData").innerHTML=text;
+        document.getElementById("marketDataClone").innerHTML=text;
     }
+    updateMarket();
+    setInterval(updateMarket,6000);
 
-})();
+    let watch=1247;
+    setInterval(()=>{
+        watch+=Math.floor(Math.random()*2);
+        document.getElementById("watchCount").innerText=watch;
+    },3000);
 
-// ============================================================
-// ORIGINAL JS (market ticker, watch count, popup)
-// ============================================================
+    let names=["Rahul","Amit","Vikas","Suresh","Rohit"];
+    function showPopup(){
+        let name=names[Math.floor(Math.random()*names.length)];
+        let amount=Math.floor(Math.random()*50+10)*1000;
+        let popup=document.getElementById("popup");
+        popup.innerHTML=`💰 ${name} made profit ₹${amount}`;
+        popup.style.display="block";
+        setTimeout(()=>{popup.style.display="none";},3000);
+    }
+    setInterval(showPopup,7000);
 
-function updateMarket(){
-  let items=["NIFTY","BANKNIFTY","BTC"];
-  let text="";
-  items.forEach(i=>{
-    let change=(Math.random()*1-0.5).toFixed(2);
-    let up=change>0;
-    text+=`${i} <span style="color:${up?'#00ff88':'#ff4d4d'}">${up?'▲':'▼'} ${Math.abs(change)}%</span> | `;
-  });
-  document.getElementById("marketData").innerHTML=text;
-  document.getElementById("marketDataClone").innerHTML=text;
-}
-updateMarket();
-setInterval(updateMarket,6000);
-
-let watch=1247;
-setInterval(()=>{
-  watch+=Math.floor(Math.random()*2);
-  document.getElementById("watchCount").innerText=watch;
-},3000);
-
-let names=["Rahul","Amit","Vikas","Suresh","Rohit"];
-function showPopup(){
-  let name=names[Math.floor(Math.random()*names.length)];
-  let amount=Math.floor(Math.random()*50+10)*1000;
-  let popup=document.getElementById("popup");
-  popup.innerHTML=`💰 ${name} made profit ₹${amount}`;
-  popup.style.display="block";
-  setTimeout(()=>{popup.style.display="none";},3000);
-}
-setInterval(showPopup,7000);
-
-// Final fallback check
-window.addEventListener('load', function() {
-    const expectedUrl = "https://t.me/+q_eY7o8PRnhhZDBl";
-    const correctPixelId = "1328426452697437";
-    console.log(`%c🔥 PANKAJ BHARDWAJ | 2 BUTTONS WITH NEW PIXEL 🔥`, "color: #00AEEF; font-weight: bold; font-size: 14px;");
-    console.log(`✅ NEW Pixel ID: ${correctPixelId}`);
-    console.log(`✅ NEW Telegram Invite: ${expectedUrl}`);
-    console.log(`✅ Button 1: Below Name | Button 2: Bottom`);
-    console.log(`✅ Both buttons tracked with Full Event Suite`);
-});
+    // Final fallback check
+    window.addEventListener('load', function() {
+        const expectedUrl = "https://t.me/+q_eY7o8PRnhhZDBl";
+        const correctPixelId = "1587408019442714";
+        console.log(`%c🔥 PANKAJ BHARDWAJ | 2 BUTTONS WITH NEW PIXEL 🔥`, "color: #00AEEF; font-weight: bold; font-size: 14px;");
+        console.log(`✅ NEW Pixel ID: ${correctPixelId}`);
+        console.log(`✅ NEW Telegram Invite: ${expectedUrl}`);
+        console.log(`✅ Button 1: Below Name | Button 2: Bottom`);
+        console.log(`✅ Both buttons tracked with Full Event Suite`);
+    });
 </script>
 
 </body>
