@@ -1,578 +1,325 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PANKAJ BHARDWAJ (WAY2LAABH) · New Pixel</title>
-  <meta name="description" content="Join our professional trading education community and learn intraday option trading strategies." />
-  <meta name="keywords" content="Trading, Intraday Trading, Options Trading, Share Market, Telegram Channel" />
-
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-  <!-- ===== NEW META PIXEL (ID: 1067698975801992) ===== -->
-  <script>
-    !function(f,b,e,v,n,t,s) 
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1067698975801992');
-    fbq('track', 'PageView');
-  </script>
-  <noscript>
-    <img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=1067698975801992&ev=PageView&noscript=1"
-    />
-  </noscript>
-  <!-- END META PIXEL CODE (NEW) -->
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KING OF NIFTY</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
+    /* RESET & BASE */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
     }
-    body{
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      min-height:100vh;
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      padding:20px;
-      background-image:url('bg.jpg');
-      background-size:cover;
-      background-position:center;
-      background-repeat:no-repeat;
-      background-attachment:fixed;
-    }
-    .card-box{
-      width:100%;
-      max-width:520px;
-      background:rgba(255,255,255,0.92);
-      border-radius:20px;
-      padding:35px 25px;
-      text-align:center;
-      box-shadow:0 0 25px rgba(0,0,0,0.15);
-      transition:0.3s ease;
-    }
-    .card-box:hover{
-      transform:translateY(-5px);
-      box-shadow:0 0 35px rgba(0,0,0,0.2);
-    }
-    .profile-pic{
-      width:130px;
-      height:130px;
-      object-fit:cover;
-      border-radius:50%;
-      border:4px solid gold;
-      margin-bottom:18px;
-    }
-    h1{
-      font-size:26px;
-      color:#c89b00;
-      font-weight:700;
-      margin-bottom:12px;
-    }
-    .subtitle{
-      font-size:16px;
-      color:#444;
-      margin-bottom:18px;
-    }
-    .features{
-      list-style:none;
-      padding:0;
-      margin:20px 0;
-    }
-    .features li{
-      margin-bottom:12px;
-      padding:12px;
-      background:rgba(255,215,0,0.12);
-      border-radius:10px;
-      font-size:15px;
-      color:#333;
-    }
-    .join-btn{
-      display:inline-block;
-      padding:14px 24px;
-      background:linear-gradient(135deg,gold,orange);
-      color:#000;
-      text-decoration:none;
-      border-radius:10px;
-      font-weight:bold;
-      transition:0.3s ease;
-      border:none;
-      cursor:pointer;
-    }
-    .join-btn:hover{
-      background:linear-gradient(135deg,orange,gold);
-      transform:scale(1.03);
-      color:#000;
-    }
-    .disclaimer{
-      margin-top:20px;
-      font-size:13px;
-      color:#555;
-      line-height:1.6;
-    }
-    .footer{
-      margin-top:15px;
-      font-size:12px;
-      color:#777;
-    }
-    @media(max-width:600px){
-      .card-box{
-        padding:25px 18px;
-      }
-      h1{
-        font-size:21px;
-      }
-      .subtitle{
-        font-size:14px;
-      }
-      .features li{
-        font-size:14px;
-      }
-    }
-    /* Toast message */
-    .toast-msg {
-      position: fixed;
-      bottom: 30px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: #1a1a2e;
+
+    body {
+      background: #0f172a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
       color: #fff;
-      padding: 10px 20px;
-      border-radius: 40px;
-      font-size: 13px;
-      font-weight: 500;
-      z-index: 9999;
-      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-      opacity: 0;
-      transition: opacity 0.3s ease;
-      pointer-events: none;
-      white-space: nowrap;
+      padding: 20px;
     }
-    .toast-msg.show {
-      opacity: 1;
+
+    /* CARD – glassmorphism */
+    .container {
+      width: 100%;
+      max-width: 420px;
+      padding: 30px 25px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+      text-align: center;
+      transition: 0.2s;
+    }
+
+    /* LOGO */
+    .logo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 2px solid #FFD700;
+      margin-bottom: 12px;
+      object-fit: cover;
+      background: #1e293b;
+    }
+
+    h1 {
+      font-size: 22px;
+      color: #FFD700;
+      margin-bottom: 6px;
+      letter-spacing: 0.5px;
+    }
+
+    h2 {
+      font-size: 15px;
+      opacity: 0.9;
+      font-weight: 400;
+      margin-bottom: 10px;
+      color: #e2e8f0;
+    }
+
+    .sub {
+      font-size: 13px;
+      opacity: 0.7;
+      margin-bottom: 18px;
+      color: #cbd5e1;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: block;
+      text-decoration: none;
+      background: #22c55e;
+      color: #000;
+      font-weight: 700;
+      padding: 16px;
+      border-radius: 10px;
+      margin: 12px 0;
+      transition: all 0.2s ease;
+      text-align: center;
+      letter-spacing: 0.3px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
+    }
+
+    .btn:hover {
+      background: #16a34a;
+      transform: scale(1.02);
+      box-shadow: 0 6px 16px rgba(34, 197, 94, 0.4);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    /* TRUST BOX */
+    .trust {
+      background: rgba(0, 255, 150, 0.08);
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 13px;
+      margin-bottom: 15px;
+      border: 1px solid rgba(0, 255, 150, 0.2);
+      color: #bbf7d0;
+    }
+
+    /* POINTS LIST */
+    .points {
+      list-style: none;
+      font-size: 14px;
+      text-align: left;
+      margin: 15px 0 10px;
+      padding-left: 0;
+    }
+
+    .points li {
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #e2e8f0;
+    }
+
+    .points li::before {
+      content: "▸";
+      color: #FFD700;
+      font-weight: 700;
+      margin-right: 4px;
+    }
+
+    /* URGENCY */
+    .timer {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #facc15;
+      background: rgba(250, 204, 21, 0.1);
+      padding: 6px 12px;
+      border-radius: 40px;
+      display: inline-block;
+      border: 1px solid rgba(250, 204, 21, 0.2);
+    }
+
+    .proof {
+      margin-top: 12px;
+      font-size: 12px;
+      opacity: 0.7;
+      color: #94a3b8;
+    }
+
+    /* RISK */
+    .risk {
+      margin-top: 16px;
+      font-size: 11px;
+      opacity: 0.5;
+      color: #94a3b8;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 14px;
+    }
+
+    /* FOOTER */
+    .footer {
+      margin-top: 20px;
+      font-size: 12px;
+      opacity: 0.6;
+      color: #94a3b8;
+    }
+
+    .footer a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* small spacing */
+    .spacer {
+      height: 4px;
     }
   </style>
 </head>
 <body>
 
-  <div class="card-box">
+<div class="container">
 
-    <!-- BUTTON 1 (TOP) -->
-    <a href="https://t.me/+q_eY7o8PRnhhZDBl"
-       target="_blank"
-       class="join-btn"
-       id="joinBtnTop"
-       data-button-name="Join Button Top"
-       data-position="top">
-       JOIN TELEGRAM CHANNEL
-    </a>
+  <!-- LOGO -->
+  <img src="https://i.ibb.co/fV2FNt0G/Cme-Fc3-J5-Fh-Rverr6vsn4-Gv-NLa-OEZQVmn-A9-UFO7m-J0i-Sl5fjk-Fz-C-Sya2-W4596g-B6-SAjq25s-B7xa-M4nn-VEd-BMTD.jpg" alt="KING OF NIFTY Logo" class="logo" loading="lazy">
 
-    <br><br>
+  <h1>KING OF NIFTY</h1>
+  <h2>NIFTY • BANKNIFTY • OPTIONS</h2>
+  <p class="sub">Daily Intraday Trading Signals & Analysis</p>
 
-    <!-- PROFILE IMAGE (UPDATED with your new logo) -->
-    <img src="https://karanmetalabe.com/wp-content/uploads/2025/11/download-9.jpg" alt="Pankaj Bhardwaj" class="profile-pic">
+  <!-- TOP BUTTON – new Telegram link + event tracking -->
+  <a href="https://t.me/+xL837aqyPBo5OGQ9" class="btn" id="joinTopBtn">
+    JOIN NOW FOR FREE TELEGRAM
+  </a>
 
-    <h1>PANKAJ BHARDWAJ <br>(WAY2LAABH)</h1>
-
-    <p class="subtitle">
-      Professional Trading Education & Market Learning Community
-    </p>
-
-    <ul class="features">
-      <li>📈 Learn Intraday Trading Strategies</li>
-      <li>💹 Educational Market Insights</li>
-      <li>📊 Option Trading Learning Support</li>
-      <li>📚 14+ Years Market Experience</li>
-    </ul>
-
-    <!-- BUTTON 2 (BOTTOM) -->
-    <a href="https://t.me/+q_eY7o8PRnhhZDBl"
-       target="_blank"
-       class="join-btn"
-       id="joinBtnBottom"
-       data-button-name="Join Button Bottom"
-       data-position="bottom">
-       JOIN TELEGRAM CHANNEL
-    </a>
-
-    <div class="disclaimer">
-      <strong>Disclaimer:</strong><br>
-      This channel and website are for educational and informational
-      purposes only. We do not provide financial, investment,
-      legal, or professional advice. Please do your own research
-      before making any financial decisions.
-    </div>
-
-    <div class="footer">
-      © 2026 WAY2LAABH. All Rights Reserved.
-    </div>
-
+  <div class="trust">
+    ✔ Trusted by 5,000+ Traders <br>
+    ✔ Daily Consistent Setups
   </div>
 
-  <!-- Toast notification -->
-  <div id="trackingToast" class="toast-msg">✅ Tracking confirmed! Redirecting to Telegram...</div>
+  <ul class="points">
+    <li>5–7 High Probability Trades</li>
+    <li>Exact Entry, SL & Target</li>
+    <li>Beginner Friendly Guidance</li>
+    <li>Live Market Updates</li>
+  </ul>
 
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- BOTTOM BUTTON – new Telegram link + event tracking -->
+  <a href="https://t.me/+xL837aqyPBo5OGQ9" class="btn" id="joinBottomBtn">
+    JOIN NOW FOR FREE TELEGRAM
+  </a>
 
-  <script>
-    // ==============================================================
-    // NEW PIXEL ID: 1067698975801992
-    // NEW TELEGRAM CHANNEL: https://t.me/+q_eY7o8PRnhhZDBl
-    // CHANNEL CODE: q_eY7o8PRnhhZDBl
-    // FULL EVENT TRACKING FOR BOTH BUTTONS + ENGAGEMENT
-    // ==============================================================
-    (function() {
-      const CONFIG = {
-        TELEGRAM_LINK: 'https://t.me/+q_eY7o8PRnhhZDBl',
-        TELEGRAM_CODE: 'q_eY7o8PRnhhZDBl',
-        PIXEL_ID: '1067698975801992',
-        CHANNEL_NAME: 'WAY2LAABH_PANKAJ_BHARDWAJ',
-        EXPERT_NAME: 'Pankaj Bhardwaj (WAY2LAABH)'
-      };
+  <div class="timer">
+    ⏳ Free Access Closing Soon
+  </div>
 
-      // Helper: Show toast message
-      function showToastMessage(message, duration = 1800) {
-        const toast = document.getElementById('trackingToast');
-        if (toast) {
-          toast.textContent = message || '✅ Tracking confirmed! Redirecting to Telegram...';
-          toast.classList.add('show');
-          setTimeout(() => {
-            toast.classList.remove('show');
-          }, duration);
-        }
-      }
+  <div class="proof">
+    📈 Limited Seats • Active Community
+  </div>
 
-      // Helper: Fire all important pixel events (new pixel)
-      function fireAllTrackingEvents(buttonElement, buttonName, position) {
-        if (typeof fbq !== 'function') {
-          console.warn("Facebook Pixel not loaded yet, but link will still work.");
-          return;
-        }
+  <p class="risk">
+    ⚠ Market investments are subject to risk
+  </p>
 
-        const eventTime = new Date().toISOString();
-        const deviceType = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ? 'mobile' : 'desktop';
+  <!-- FOOTER -->
+  <div class="footer">
+    Powered by 
+    <a href="https://t.me/+rueXSRWaGdE4YmY1" target="_blank" rel="noopener">
+      Ad Craft Agency
+    </a>
+  </div>
+</div>
 
-        // 1. LEAD event
-        fbq('track', 'Lead', {
-          content_name: buttonName,
-          content_category: 'Telegram_Channel_Join_WAY2LAABH_NEW',
-          button_position: position,
-          method: 'Telegram_Redirect',
-          currency: 'USD',
-          value: 0.01,
-          channel: CONFIG.CHANNEL_NAME,
-          expert: CONFIG.EXPERT_NAME,
-          pixel_id: CONFIG.PIXEL_ID,
-          device: deviceType,
-          telegram_code: CONFIG.TELEGRAM_CODE
+<!-- ===== NEW META PIXEL (ID: 1563229355472602) ===== -->
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1563229355472602');   // <--- NEW PIXEL ID
+  fbq('track', 'PageView');
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1563229355472602&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<!-- ===== EVENT TRACKING for both JOIN buttons ===== -->
+<script>
+  (function() {
+    // Ensure fbq is available (Meta Pixel already loaded)
+    function trackJoinEvent() {
+      if (typeof fbq !== 'undefined') {
+        fbq('track', 'JoinTelegram', {
+          content_name: 'KING OF NIFTY',
+          content_category: 'Telegram_CTA',
+          currency: 'INR',
+          value: 0
         });
-
-        // 2. CompleteRegistration Event
-        fbq('track', 'CompleteRegistration', {
-          registration_method: 'Telegram_Join_Button',
-          content_name: 'WAY2LAABH_TELEGRAM_JOIN_NEW',
-          status: 'initiated_join',
-          button_used: buttonName,
-          expert: CONFIG.EXPERT_NAME,
-          pixel_id: CONFIG.PIXEL_ID,
-          telegram_code: CONFIG.TELEGRAM_CODE
-        });
-
-        // 3. Contact Event
-        fbq('track', 'Contact', {
-          contact_method: 'Telegram_Channel',
-          content_name: 'WAY2LAABH_Telegram_Join_New',
-          expert: CONFIG.EXPERT_NAME,
-          pixel_id: CONFIG.PIXEL_ID,
-          telegram_code: CONFIG.TELEGRAM_CODE
-        });
-
-        // 4. CustomEvent
-        fbq('trackCustom', 'WAY2LAABH_TelegramJoin_New', {
-          button_name: buttonName,
-          button_label: buttonName,
-          position_on_page: position,
-          page_section: 'cta_telegram',
-          timestamp: eventTime,
-          device_type: deviceType,
-          expert: CONFIG.EXPERT_NAME,
-          pixel_id: CONFIG.PIXEL_ID,
-          source: 'way2laabh_landing_new',
-          telegram_code: CONFIG.TELEGRAM_CODE,
-          telegram_link: CONFIG.TELEGRAM_LINK
-        });
-
-        // 5. InitiateContact Event
-        fbq('track', 'InitiateContact', {
-          contact_method: 'Telegram_Channel_Join',
-          content_name: 'WAY2LAABH_Telegram_New',
-          expert: CONFIG.EXPERT_NAME,
-          pixel_id: CONFIG.PIXEL_ID,
-          telegram_code: CONFIG.TELEGRAM_CODE
-        });
-
-        console.log(`[Pixel ${CONFIG.PIXEL_ID}] ✅ Events fired for "${buttonName}" at "${position}"`);
-        console.log(`📊 Expert: ${CONFIG.EXPERT_NAME}`);
-        console.log(`📎 Telegram Code: ${CONFIG.TELEGRAM_CODE}`);
-        showToastMessage(`✅ Joined! Events tracked (${CONFIG.PIXEL_ID})`, 1500);
-      }
-
-      // Setup button with tracking
-      function setupButtonWithTracking(button, defaultName, defaultPosition) {
-        if (!button) return null;
-        let buttonName = button.getAttribute('data-button-name') || defaultName;
-        let position = button.getAttribute('data-position') || defaultPosition;
-        const originalHref = CONFIG.TELEGRAM_LINK;
-
-        const newBtn = button.cloneNode(true);
-        if (button.parentNode) {
-          button.parentNode.replaceChild(newBtn, button);
-        }
-        newBtn.setAttribute('href', originalHref);
-        newBtn.setAttribute('target', '_blank');
-        newBtn.setAttribute('rel', 'noopener noreferrer');
-
-        let isProcessing = false;
-
-        newBtn.addEventListener('click', function(e) {
-          if (isProcessing) return;
-          isProcessing = true;
-
-          const targetUrl = this.href;
-          e.preventDefault();
-
-          fireAllTrackingEvents(newBtn, buttonName, position);
-
-          setTimeout(function() {
-            if (targetUrl && targetUrl !== '#') {
-              window.open(targetUrl, '_blank');
-            }
-            isProcessing = false;
-          }, 350);
-        });
-        return newBtn;
-      }
-
-      let topBtn = document.getElementById('joinBtnTop');
-      let bottomBtn = document.getElementById('joinBtnBottom');
-
-      const trackedTop = setupButtonWithTracking(topBtn, 'Join Button Top', 'top');
-      const trackedBottom = setupButtonWithTracking(bottomBtn, 'Join Button Bottom', 'bottom');
-
-      // ========== SCROLL DEPTH TRACKING ==========
-      let scroll25 = false, scroll50 = false, scroll75 = false, scroll100 = false;
-      window.addEventListener('scroll', function() {
-        const winScroll = window.scrollY;
-        const docHeight = document.body.scrollHeight - window.innerHeight;
-        if (docHeight <= 0) return;
-        const percent = (winScroll / docHeight) * 100;
-
-        if (!scroll25 && percent >= 25) {
-          if (typeof fbq === 'function') {
-            fbq('track', 'ScrollDepth', { depth: '25%', page: 'way2laabh_landing_new', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-            fbq('trackCustom', 'EngagementScroll_New', { percent: 25, channel: CONFIG.CHANNEL_NAME, expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-          }
-          scroll25 = true;
-        }
-        if (!scroll50 && percent >= 50) {
-          if (typeof fbq === 'function') {
-            fbq('track', 'ScrollDepth', { depth: '50%', page: 'way2laabh_landing_new', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-            fbq('trackCustom', 'EngagementScroll_New', { percent: 50, channel: CONFIG.CHANNEL_NAME, expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-          }
-          scroll50 = true;
-        }
-        if (!scroll75 && percent >= 75) {
-          if (typeof fbq === 'function') {
-            fbq('track', 'ScrollDepth', { depth: '75%', page: 'way2laabh_landing_new', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-            fbq('trackCustom', 'EngagementScroll_New', { percent: 75, channel: CONFIG.CHANNEL_NAME, expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-          }
-          scroll75 = true;
-        }
-        if (!scroll100 && percent >= 99) {
-          if (typeof fbq === 'function') {
-            fbq('track', 'ScrollDepth', { depth: '100%', page: 'way2laabh_landing_new', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-            fbq('trackCustom', 'EngagementScroll_New', { percent: 100, channel: CONFIG.CHANNEL_NAME, expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-          }
-          scroll100 = true;
-        }
-      });
-
-      // ========== PAGE VIEW (already fired in Meta Pixel init) ==========
-      // Additional ViewContent for deeper tracking
-      if (typeof fbq === 'function') {
-        fbq('track', 'ViewContent', {
-          content_name: 'WAY2LAABH_Landing_Page_New',
-          content_category: 'Trading_Education',
-          currency: 'USD',
-          value: 0,
-          expert: CONFIG.EXPERT_NAME,
-          pixel_id: CONFIG.PIXEL_ID,
-          telegram_code: CONFIG.TELEGRAM_CODE
-        });
-        fbq('trackCustom', 'LandingPageViewed_WAY2LAABH_New', {
-          version: '2.0_Final_TwoButtons_NewPixel_1067698975801992',
-          telegram_link: CONFIG.TELEGRAM_LINK,
-          telegram_code: CONFIG.TELEGRAM_CODE,
-          expert: CONFIG.EXPERT_NAME,
-          pixel_id: CONFIG.PIXEL_ID
-        });
-        console.log(`[Pixel ${CONFIG.PIXEL_ID}] ViewContent tracked. Link: ${CONFIG.TELEGRAM_LINK}`);
-      }
-
-      // ========== TIME ON PAGE ==========
-      let startTime = Date.now();
-      let timeTrackedFlag = false;
-      function trackTimeSpent() {
-        if (timeTrackedFlag) return;
-        const seconds = Math.floor((Date.now() - startTime) / 1000);
-        if (seconds > 5 && typeof fbq === 'function') {
-          fbq('trackCustom', 'TimeOnPage_New', {
-            seconds_spent: seconds,
-            page: 'way2laabh_landing_new',
-            channel: CONFIG.CHANNEL_NAME,
-            expert: CONFIG.EXPERT_NAME,
-            pixel_id: CONFIG.PIXEL_ID
-          });
-          timeTrackedFlag = true;
-        }
-      }
-      window.addEventListener('beforeunload', trackTimeSpent);
-      document.addEventListener('visibilitychange', function() {
-        if (document.hidden) trackTimeSpent();
-      });
-
-      // ========== BUTTON IMPRESSION ==========
-      if (typeof fbq === 'function') {
-        const impressionObserver = new IntersectionObserver((entries) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting && entry.target) {
-              const btnId = entry.target.id || 'unknown';
-              const btnName = entry.target.getAttribute('data-button-name') || 'join_button';
-              fbq('trackCustom', 'ButtonImpression_New', {
-                button_id: btnId,
-                button_name: btnName,
-                visible: true,
-                channel: CONFIG.CHANNEL_NAME,
-                expert: CONFIG.EXPERT_NAME,
-                pixel_id: CONFIG.PIXEL_ID
-              });
-              impressionObserver.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.5 });
-
-        const allTrackedButtons = [trackedTop, trackedBottom].filter(btn => btn);
-        allTrackedButtons.forEach(btn => {
-          if (btn) impressionObserver.observe(btn);
-        });
-      }
-
-      // ========== HOVER INTENT ==========
-      const hoverTracked = { top: false, bottom: false };
-      document.body.addEventListener('mouseover', function(e) {
-        const target = e.target.closest('.join-btn');
-        if (target && target.id === 'joinBtnTop' && !hoverTracked.top) {
-          hoverTracked.top = true;
-          if (typeof fbq === 'function') {
-            fbq('trackCustom', 'ButtonHoverIntent_New', { button_position: 'Top_Join_Button', action: 'hover', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-          }
-        }
-        if (target && target.id === 'joinBtnBottom' && !hoverTracked.bottom) {
-          hoverTracked.bottom = true;
-          if (typeof fbq === 'function') {
-            fbq('trackCustom', 'ButtonHoverIntent_New', { button_position: 'Bottom_Join_Button', action: 'hover', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-          }
-        }
-      });
-
-      // ========== GLOBAL DELEGATION (for any other Telegram links) ==========
-      document.body.addEventListener('click', function(e) {
-        const anchor = e.target.closest('a');
-        if (anchor && anchor.href && anchor.href.includes('t.me/+q_eY7o8PRnhhZDBl')) {
-          if (!anchor.hasAttribute('data-telegram-tracked-final-new')) {
-            let dynamicName = anchor.innerText.trim().slice(0, 50) || 'Telegram_Link_WAY2LAABH_NEW';
-            if (typeof fbq === 'function') {
-              fbq('track', 'Lead', {
-                content_name: dynamicName,
-                content_category: 'dynamic_telegram_way2laabh_new',
-                expert: CONFIG.EXPERT_NAME,
-                pixel_id: CONFIG.PIXEL_ID,
-                telegram_code: CONFIG.TELEGRAM_CODE
-              });
-              fbq('trackCustom', 'WAY2LAABH_TelegramJoin_New', {
-                button_name: dynamicName,
-                expert: CONFIG.EXPERT_NAME,
-                pixel_id: CONFIG.PIXEL_ID,
-                telegram_code: CONFIG.TELEGRAM_CODE
-              });
-            }
-            anchor.setAttribute('data-telegram-tracked-final-new', 'true');
-          }
-        }
-      });
-
-      // ========== RE-FIRE PAGEVIEW ==========
-      if (typeof fbq === 'function') {
+        console.log('✅ fbq track: JoinTelegram');
+      } else {
+        console.warn('fbq not ready, retrying...');
+        // Retry after a short delay if pixel not loaded
         setTimeout(function() {
-          fbq('track', 'PageView', {
-            revisit_confirmation: true,
-            theme: 'premium_gold_dark',
-            tracking_status: 'active',
-            expert: CONFIG.EXPERT_NAME,
-            pixel_id: CONFIG.PIXEL_ID,
-            telegram_code: CONFIG.TELEGRAM_CODE
-          });
-        }, 500);
-      }
-
-      // ========== CONSOLE ==========
-      console.log('%c🏆 WAY2LAABH | PANKAJ BHARDWAJ (NEW PIXEL 1067698975801992) 🏆', 'color: #c89b00; font-weight: bold; font-size: 15px;');
-      console.log(`✅ Expert: ${CONFIG.EXPERT_NAME}`);
-      console.log(`✅ Pixel ID: ${CONFIG.PIXEL_ID}`);
-      console.log(`✅ Telegram Link: ${CONFIG.TELEGRAM_LINK}`);
-      console.log(`✅ Telegram Code: ${CONFIG.TELEGRAM_CODE}`);
-      console.log('✅ Total Buttons: 2');
-      console.log('✅ Events: Lead, CompleteRegistration, Contact, InitiateContact, CustomEvent');
-      console.log('✅ Additional: ScrollDepth, TimeOnPage, ButtonImpression, HoverIntent');
-
-      window.way2laabhPixelHelperNew = {
-        config: () => console.log('Pixel Config (NEW):', CONFIG),
-        testEvent: () => {
-          if (typeof fbq === 'function') {
-            fbq('track', 'Lead', { test: true, expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
-            console.log(`✅ Test event sent to Pixel ID: ${CONFIG.PIXEL_ID}`);
+          if (typeof fbq !== 'undefined') {
+            fbq('track', 'JoinTelegram', {
+              content_name: 'KING OF NIFTY',
+              content_category: 'Telegram_CTA'
+            });
+            console.log('✅ fbq track (retry): JoinTelegram');
           }
-        },
-        status: () => {
-          console.log('📊 Status (NEW):');
-          console.log(`  Pixel Ready: ${typeof fbq === 'function' ? '✅' : '❌'}`);
-          console.log(`  Pixel ID: ${CONFIG.PIXEL_ID}`);
-          console.log(`  Link: ${CONFIG.TELEGRAM_LINK}`);
-        }
-      };
-      console.log('💡 Debug: type "way2laabhPixelHelperNew.status()"');
+        }, 300);
+      }
+    }
 
-    })();
-  </script>
+    // Get both buttons
+    const topBtn = document.getElementById('joinTopBtn');
+    const bottomBtn = document.getElementById('joinBottomBtn');
 
-  <!-- Fallback noscript (NEW Pixel) -->
-  <noscript>
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1067698975801992&ev=Lead&noscript=1"/>
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1067698975801992&ev=CompleteRegistration&noscript=1"/>
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1067698975801992&ev=Contact&noscript=1"/>
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1067698975801992&ev=InitiateContact&noscript=1"/>
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1067698975801992&ev=CustomEvent&noscript=1"/>
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1067698975801992&ev=ViewContent&noscript=1"/>
-  </noscript>
+    // Helper: attach event with tracking + navigation
+    function attachTrackAndNavigate(btn) {
+      if (!btn) return;
+      btn.addEventListener('click', function(e) {
+        // track the event
+        trackJoinEvent();
+
+        // optional: you can let the default href work (already set)
+        // we keep default navigation – the link opens in same tab
+        // we let the browser navigate normally.
+        // (no e.preventDefault() so href works)
+      });
+    }
+
+    attachTrackAndNavigate(topBtn);
+    attachTrackAndNavigate(bottomBtn);
+
+    // Also track page view once more (optional) but pixel already did PageView
+    console.log('🔔 Event tracking attached to both JOIN buttons (new pixel & channel)');
+  })();
+</script>
+
+<!-- ensure the new channel link is present in both buttons -->
+<!-- Meta pixel updated to ID: 1563229355472602 -->
+<!-- Telegram link updated to: https://t.me/+xL837aqyPBo5OGQ9 -->
 
 </body>
 </html>
