@@ -1,325 +1,538 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KING OF NIFTY</title>
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>
-    /* RESET & BASE */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Poppins', sans-serif;
-    }
+    <meta charset="UTF-8">
+    <!-- This site is hosted on Netlify. Anyone can build and deploy a site like this one for free -->
+    <meta name="hosting-provider" content="Netlify">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>PANKAJ BHARDWAJ • Stock Market Elite</title>
+    <meta name="description" content="Join PANKAJ BHARDWAJ for NIFTY BANKNIFTY & Stock Options - Daily 3-4 calls, 80-90% accuracy">
+    
+    <!-- NEW META PIXEL CODE (Updated Pixel ID: 1563229355472602) -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1563229355472602');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=1563229355472602&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End New Meta Pixel Code -->
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    body {
-      background: #0f172a;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      color: #fff;
-      padding: 20px;
-    }
+        body {
+            background: linear-gradient(135deg, #0a0f1a 0%, #0a1a2f 50%, #071221 100%);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            padding: 2rem 1.2rem;
+            min-height: 100vh;
+        }
 
-    /* CARD – glassmorphism */
-    .container {
-      width: 100%;
-      max-width: 420px;
-      padding: 30px 25px;
-      border-radius: 18px;
-      background: rgba(255, 255, 255, 0.05);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
-      text-align: center;
-      transition: 0.2s;
-    }
+        .card {
+            max-width: 620px;
+            margin: 0 auto;
+            background: rgba(8, 18, 32, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: 48px;
+            padding: 2rem 1.8rem 2.5rem;
+            border: 1px solid rgba(0, 100, 255, 0.2);
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(59, 130, 246, 0.1);
+        }
 
-    /* LOGO */
-    .logo {
-      width: 80px;
-      height: 80px;
-      border-radius: 50%;
-      border: 2px solid #FFD700;
-      margin-bottom: 12px;
-      object-fit: cover;
-      background: #1e293b;
-    }
+        .logo-area {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+        .logo-img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 30px;
+            box-shadow: 0 15px 25px -8px black, 0 0 0 3px #1e3a8a;
+        }
+        .channel-name {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 800;
+            background: linear-gradient(120deg, #ffffff, #a0c4ff, #ffffff);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-top: 1rem;
+            letter-spacing: -0.3px;
+        }
+        .badge {
+            text-align: center;
+            margin-top: 6px;
+        }
+        .badge span {
+            background: rgba(0, 100, 200, 0.25);
+            padding: 5px 14px;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: #9acdff;
+            display: inline-block;
+        }
 
-    h1 {
-      font-size: 22px;
-      color: #FFD700;
-      margin-bottom: 6px;
-      letter-spacing: 0.5px;
-    }
+        .btn-first {
+            margin: 1.5rem 0 0.8rem;
+        }
+        
+        .tele-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: linear-gradient(100deg, #0c2f6e 0%, #0f3d7a 50%, #12488b 100%);
+            border: none;
+            padding: 1rem 1.2rem;
+            border-radius: 60px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(30, 100, 200, 0.5);
+            cursor: pointer;
+            text-align: center;
+        }
+        .tele-btn:hover {
+            transform: translateY(-3px);
+            background: linear-gradient(100deg, #144c8a, #1a5cae);
+            box-shadow: 0 15px 28px -5px black;
+        }
+        .tele-btn:active {
+            transform: translateY(2px);
+        }
+        
+        .telegram-icon {
+            font-size: 1.5rem;
+        }
 
-    h2 {
-      font-size: 15px;
-      opacity: 0.9;
-      font-weight: 400;
-      margin-bottom: 10px;
-      color: #e2e8f0;
-    }
+        .stock-card {
+            background: rgba(2, 12, 24, 0.7);
+            border-radius: 32px;
+            padding: 1.5rem 1.5rem;
+            margin: 1.8rem 0;
+            border-left: 4px solid #2b6ef0;
+            border-right: 1px solid #1f3a60;
+        }
+        .stock-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #c7e2ff;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .points-list {
+            list-style: none;
+        }
+        .points-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 500;
+            color: #e0edff;
+            font-size: 0.95rem;
+        }
+        .points-list li::before {
+            content: "✅";
+            font-size: 1rem;
+        }
+        .disclaimer-tag {
+            background: #0a1a2c;
+            padding: 10px 12px;
+            border-radius: 28px;
+            text-align: center;
+            font-size: 0.75rem;
+            font-weight: 500;
+            margin-top: 1rem;
+            color: #ffdd99;
+        }
+        .live-stats {
+            background: #07172b;
+            text-align: center;
+            padding: 8px;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            margin-top: 12px;
+            color: #88b8ff;
+        }
+        
+        .btn-last {
+            margin: 1rem 0 0.5rem;
+        }
 
-    .sub {
-      font-size: 13px;
-      opacity: 0.7;
-      margin-bottom: 18px;
-      color: #cbd5e1;
-    }
+        .footer-note {
+            font-size: 0.7rem;
+            text-align: center;
+            margin-top: 1.8rem;
+            color: #6b8bb0;
+            border-top: 1px solid #1e3452;
+            padding-top: 1.2rem;
+        }
+        
+        .pixel-badge {
+            text-align: center;
+            margin-top: 1.2rem;
+            font-size: 0.65rem;
+            color: #4a7a9c;
+            background: rgba(0, 50, 100, 0.15);
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            display: inline-block;
+            width: auto;
+            border: 1px solid #1a3a5a;
+        }
+        .pixel-badge span {
+            font-weight: 600;
+            color: #6a9acf;
+        }
 
-    /* BUTTONS */
-    .btn {
-      display: block;
-      text-decoration: none;
-      background: #22c55e;
-      color: #000;
-      font-weight: 700;
-      padding: 16px;
-      border-radius: 10px;
-      margin: 12px 0;
-      transition: all 0.2s ease;
-      text-align: center;
-      letter-spacing: 0.3px;
-      border: none;
-      cursor: pointer;
-      box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
-    }
+        /* Toast notification */
+        .toast-msg {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #1a5cae, #0c2f6e);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 700;
+            z-index: 1000;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+            text-align: center;
+            max-width: 90%;
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+        .toast-msg.show {
+            opacity: 1;
+        }
 
-    .btn:hover {
-      background: #16a34a;
-      transform: scale(1.02);
-      box-shadow: 0 6px 16px rgba(34, 197, 94, 0.4);
-    }
-
-    .btn:active {
-      transform: scale(0.98);
-    }
-
-    /* TRUST BOX */
-    .trust {
-      background: rgba(0, 255, 150, 0.08);
-      padding: 10px;
-      border-radius: 10px;
-      font-size: 13px;
-      margin-bottom: 15px;
-      border: 1px solid rgba(0, 255, 150, 0.2);
-      color: #bbf7d0;
-    }
-
-    /* POINTS LIST */
-    .points {
-      list-style: none;
-      font-size: 14px;
-      text-align: left;
-      margin: 15px 0 10px;
-      padding-left: 0;
-    }
-
-    .points li {
-      margin: 8px 0;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      color: #e2e8f0;
-    }
-
-    .points li::before {
-      content: "▸";
-      color: #FFD700;
-      font-weight: 700;
-      margin-right: 4px;
-    }
-
-    /* URGENCY */
-    .timer {
-      margin-top: 10px;
-      font-size: 13px;
-      color: #facc15;
-      background: rgba(250, 204, 21, 0.1);
-      padding: 6px 12px;
-      border-radius: 40px;
-      display: inline-block;
-      border: 1px solid rgba(250, 204, 21, 0.2);
-    }
-
-    .proof {
-      margin-top: 12px;
-      font-size: 12px;
-      opacity: 0.7;
-      color: #94a3b8;
-    }
-
-    /* RISK */
-    .risk {
-      margin-top: 16px;
-      font-size: 11px;
-      opacity: 0.5;
-      color: #94a3b8;
-      border-top: 1px solid rgba(255, 255, 255, 0.05);
-      padding-top: 14px;
-    }
-
-    /* FOOTER */
-    .footer {
-      margin-top: 20px;
-      font-size: 12px;
-      opacity: 0.6;
-      color: #94a3b8;
-    }
-
-    .footer a {
-      color: #38bdf8;
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .footer a:hover {
-      text-decoration: underline;
-    }
-
-    /* small spacing */
-    .spacer {
-      height: 4px;
-    }
-  </style>
+        @media (max-width: 500px) {
+            .card {
+                padding: 1.5rem 1.2rem;
+            }
+            .channel-name {
+                font-size: 1.6rem;
+            }
+            .tele-btn {
+                font-size: 1rem;
+                padding: 0.85rem 1rem;
+            }
+        }
+    </style>
 </head>
 <body>
 
-<div class="container">
-
-  <!-- LOGO -->
-  <img src="https://i.ibb.co/fV2FNt0G/Cme-Fc3-J5-Fh-Rverr6vsn4-Gv-NLa-OEZQVmn-A9-UFO7m-J0i-Sl5fjk-Fz-C-Sya2-W4596g-B6-SAjq25s-B7xa-M4nn-VEd-BMTD.jpg" alt="KING OF NIFTY Logo" class="logo" loading="lazy">
-
-  <h1>KING OF NIFTY</h1>
-  <h2>NIFTY • BANKNIFTY • OPTIONS</h2>
-  <p class="sub">Daily Intraday Trading Signals & Analysis</p>
-
-  <!-- TOP BUTTON – new Telegram link + event tracking -->
-  <a href="https://t.me/+xL837aqyPBo5OGQ9" class="btn" id="joinTopBtn">
-    JOIN NOW FOR FREE TELEGRAM
-  </a>
-
-  <div class="trust">
-    ✔ Trusted by 5,000+ Traders <br>
-    ✔ Daily Consistent Setups
-  </div>
-
-  <ul class="points">
-    <li>5–7 High Probability Trades</li>
-    <li>Exact Entry, SL & Target</li>
-    <li>Beginner Friendly Guidance</li>
-    <li>Live Market Updates</li>
-  </ul>
-
-  <!-- BOTTOM BUTTON – new Telegram link + event tracking -->
-  <a href="https://t.me/+xL837aqyPBo5OGQ9" class="btn" id="joinBottomBtn">
-    JOIN NOW FOR FREE TELEGRAM
-  </a>
-
-  <div class="timer">
-    ⏳ Free Access Closing Soon
-  </div>
-
-  <div class="proof">
-    📈 Limited Seats • Active Community
-  </div>
-
-  <p class="risk">
-    ⚠ Market investments are subject to risk
-  </p>
-
-  <!-- FOOTER -->
-  <div class="footer">
-    Powered by 
-    <a href="https://t.me/+rueXSRWaGdE4YmY1" target="_blank" rel="noopener">
-      Ad Craft Agency
-    </a>
-  </div>
+<div class="card">
+    <div class="logo-area">
+        <img class="logo-img" src="https://karanmetalabe.com/wp-content/uploads/2025/11/download-9.jpg" alt="PANKAJ BHARDWAJ Stock Logo" onerror="this.src='https://placehold.co/100x100/0B2B5E/white?text=STOCK'">
+    </div>
+    
+    <div class="channel-name">PANKAJ BHARDWAJ</div>
+    <div class="badge"><span>⚡ NIFTY • BANKNIFTY • OPTIONS ⚡</span></div>
+    
+    <!-- BUTTON 1: Telegram Join (Top) -->
+    <div class="btn-first">
+        <a href="https://t.me/+ufoKO-KNtTFhODll" target="_blank" rel="noopener noreferrer" class="tele-btn" data-track="join_top">
+            <span class="telegram-icon">📲</span> JOIN TELEGRAM CHANNEL
+            <span>🚀</span>
+        </a>
+    </div>
+    
+    <div class="stock-card">
+        <div class="stock-title">
+            <span>📊</span> NIFTY BANKNIFTY & STOCK OPTIONS...
+        </div>
+        <ul class="points-list">
+            <li>✅ Get up to 100-300 Points</li>
+            <li>✅ 80-90% Accuracy</li>
+            <li>✅ 3-4 observational Call daily</li>
+            <li>✅ 3 daily best trade for all</li>
+        </ul>
+        <div class="disclaimer-tag">
+            📢 Disclaimer:- DAILY FREE DEMO CALL ✅
+        </div>
+        <div class="live-stats">
+            🔴 LIVE STOCK ANALYSIS • MARKET UPDATES • FII/DII DATA 🔴
+        </div>
+    </div>
+    
+    <!-- BUTTON 2: Telegram Join (Bottom) -->
+    <div class="btn-last">
+        <a href="https://t.me/+ufoKO-KNtTFhODll" target="_blank" rel="noopener noreferrer" class="tele-btn" data-track="join_bottom">
+            <span class="telegram-icon">⚡</span> JOIN TELEGRAM NOW
+            <span>💎</span>
+        </a>
+    </div>
+    
+    <div style="text-align: center;">
+        <div class="pixel-badge">
+            <span>🔵 Meta Pixel Active</span> · ID: 1563229355472602
+        </div>
+    </div>
+    
+    <div class="footer-note">
+        🔒 Instant Access • 5000+ Active Members • Daily Free Calls <br>
+        © PANKAJ BHARDWAJ — Stock Market Intelligence
+    </div>
 </div>
 
-<!-- ===== NEW META PIXEL (ID: 1563229355472602) ===== -->
-<!-- Meta Pixel Code -->
-<script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '1563229355472602');   // <--- NEW PIXEL ID
-  fbq('track', 'PageView');
-</script>
-<noscript>
-  <img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1563229355472602&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Meta Pixel Code -->
+<!-- Toast notification -->
+<div id="trackingToast" class="toast-msg">✅ Event tracked successfully!</div>
 
-<!-- ===== EVENT TRACKING for both JOIN buttons ===== -->
 <script>
-  (function() {
-    // Ensure fbq is available (Meta Pixel already loaded)
-    function trackJoinEvent() {
-      if (typeof fbq !== 'undefined') {
-        fbq('track', 'JoinTelegram', {
-          content_name: 'KING OF NIFTY',
-          content_category: 'Telegram_CTA',
-          currency: 'INR',
-          value: 0
+    (function() {
+        // UPDATED TELEGRAM CHANNEL LINK
+        const TELEGRAM_LINK = "https://t.me/+ufoKO-KNtTFhODll";
+        
+        // NEW PIXEL ID
+        const PIXEL_ID = "1563229355472602";
+        const BRAND_NAME = "PANKAJ_BHARDWAJ";
+        
+        // Toast helper
+        function showToast(message, duration = 1800) {
+            const toast = document.getElementById('trackingToast');
+            if (toast) {
+                toast.textContent = message || '✅ Event tracked!';
+                toast.classList.add('show');
+                setTimeout(() => toast.classList.remove('show'), duration);
+            }
+        }
+        
+        // Force update any telegram button to use the exact link
+        const allTeleButtons = document.querySelectorAll('.tele-btn');
+        allTeleButtons.forEach(btn => {
+            if (btn.getAttribute('href') !== TELEGRAM_LINK) {
+                btn.setAttribute('href', TELEGRAM_LINK);
+            }
+            btn.setAttribute('target', '_blank');
+            btn.setAttribute('rel', 'noopener noreferrer');
         });
-        console.log('✅ fbq track: JoinTelegram');
-      } else {
-        console.warn('fbq not ready, retrying...');
-        // Retry after a short delay if pixel not loaded
-        setTimeout(function() {
-          if (typeof fbq !== 'undefined') {
-            fbq('track', 'JoinTelegram', {
-              content_name: 'KING OF NIFTY',
-              content_category: 'Telegram_CTA'
+        
+        // Meta Pixel safe wrapper
+        function safeFbq() {
+            if (typeof fbq !== 'undefined' && fbq !== null && typeof fbq === 'function') {
+                return fbq;
+            }
+            return function() { console.log('Meta Pixel fallback:', arguments); };
+        }
+        
+        // Track Telegram button clicks with Pixel (5 events)
+        function trackTelegramClick(event) {
+            if (this._tracked) return;
+            this._tracked = true;
+            setTimeout(() => { this._tracked = false; }, 600);
+            
+            // Determine button position
+            const trackAttr = this.getAttribute('data-track') || 'telegram_unknown';
+            const buttonPosition = trackAttr === 'join_top' ? 'Top_Header_CTA' : 'Bottom_Footer_CTA';
+            const buttonText = trackAttr === 'join_top' ? 'JOIN TELEGRAM CHANNEL' : 'JOIN TELEGRAM NOW';
+            
+            try {
+                const fbqFunc = safeFbq();
+                if (typeof fbqFunc === 'function') {
+                    // 1. LEAD event (primary conversion)
+                    fbqFunc('track', 'Lead', {
+                        content_name: `${BRAND_NAME}_Telegram_Join`,
+                        content_category: 'Telegram_Invite',
+                        button_location: buttonPosition,
+                        cta_text: buttonText,
+                        telegram_invite_link: TELEGRAM_LINK,
+                        currency: 'INR',
+                        value: 1,
+                        method: 'click',
+                        brand: BRAND_NAME,
+                        pixel_id: PIXEL_ID
+                    });
+                    
+                    // 2. SUBSCRIBE event
+                    fbqFunc('track', 'Subscribe', {
+                        content_name: `${BRAND_NAME}_Telegram_Channel`,
+                        status: 'subscribed',
+                        button_position: buttonPosition,
+                        channel_name: BRAND_NAME,
+                        subscription_method: 'telegram_join_link',
+                        button_used: buttonText,
+                        pixel_id: PIXEL_ID
+                    });
+                    
+                    // 3. CONTACT event
+                    fbqFunc('track', 'Contact', {
+                        contact_method: 'Telegram_Channel_Join',
+                        button_id: trackAttr,
+                        page_section: buttonPosition.includes('Top') ? 'Hero_Section' : 'Footer_Section',
+                        channel_name: BRAND_NAME,
+                        brand: BRAND_NAME,
+                        pixel_id: PIXEL_ID
+                    });
+                    
+                    // 4. Custom: JoinTelegramClick
+                    fbqFunc('trackCustom', 'JoinTelegramClick', {
+                        event_source: `${BRAND_NAME}_LandingPage`,
+                        button_position: buttonPosition,
+                        button_name: buttonText,
+                        url_destination: TELEGRAM_LINK,
+                        timestamp_ms: Date.now(),
+                        brand: BRAND_NAME,
+                        pixel_id: PIXEL_ID
+                    });
+                    
+                    // 5. Custom: PankajBhardwajSubscription (specific to brand)
+                    fbqFunc('trackCustom', 'PankajBhardwajSubscription', {
+                        trader_level: 'elite',
+                        daily_signals: '3-4 observational calls',
+                        points_range: '100-300_points',
+                        accuracy: '80-90%',
+                        nifty_banknifty: 'active',
+                        pixel_id: PIXEL_ID
+                    });
+                    
+                    showToast('✅ 5 events tracked!', 1600);
+                    console.log('✅ Meta Pixel 5 events tracked | Pixel:', PIXEL_ID);
+                    console.log('📍 Lead + Subscribe + Contact + JoinTelegramClick + PankajBhardwajSubscription');
+                    console.log('🎯 Button:', buttonPosition);
+                    console.log('🔗 Telegram Link:', TELEGRAM_LINK);
+                } else {
+                    console.warn('fbq not available, Telegram link will open normally');
+                    showToast('📱 Opening Telegram...', 1200);
+                }
+            } catch(e) {
+                console.error('Pixel error (Telegram):', e);
+            }
+            return true;
+        }
+        
+        // Attach event listeners to Telegram buttons
+        const telegramBtns = document.querySelectorAll('.tele-btn');
+        telegramBtns.forEach(btn => {
+            btn.removeEventListener('click', trackTelegramClick);
+            btn.addEventListener('click', trackTelegramClick);
+        });
+        
+        // Page load tracking with NEW Pixel
+        window.addEventListener('load', function() {
+            if (typeof fbq !== 'undefined' && fbq !== null && typeof fbq === 'function') {
+                // Enhanced PageView
+                fbq('track', 'PageView', {
+                    page_engagement: 'full_landing_page',
+                    trader_name: BRAND_NAME,
+                    offer_type: 'NIFTY_BANKNIFTY_OPTIONS',
+                    accuracy: '80-90%',
+                    daily_calls: '3-4',
+                    pixel_id: PIXEL_ID
+                });
+                
+                // Custom landing event
+                fbq('trackCustom', 'EliteLandingPageView', {
+                    trader_name: BRAND_NAME,
+                    offer_type: 'NIFTY_BANKNIFTY_OPTIONS',
+                    accuracy: '80-90%',
+                    daily_calls: '3-4',
+                    pixel_id: PIXEL_ID,
+                    brand: BRAND_NAME
+                });
+                console.log('✅ PageView & custom landing event tracked with NEW Pixel:', PIXEL_ID);
+            }
+            
+            // Verify all telegram links
+            const checkTeleLinks = document.querySelectorAll('.tele-btn');
+            checkTeleLinks.forEach(link => {
+                if (link.getAttribute('href') !== TELEGRAM_LINK) {
+                    link.setAttribute('href', TELEGRAM_LINK);
+                }
             });
-            console.log('✅ fbq track (retry): JoinTelegram');
-          }
-        }, 300);
-      }
-    }
-
-    // Get both buttons
-    const topBtn = document.getElementById('joinTopBtn');
-    const bottomBtn = document.getElementById('joinBottomBtn');
-
-    // Helper: attach event with tracking + navigation
-    function attachTrackAndNavigate(btn) {
-      if (!btn) return;
-      btn.addEventListener('click', function(e) {
-        // track the event
-        trackJoinEvent();
-
-        // optional: you can let the default href work (already set)
-        // we keep default navigation – the link opens in same tab
-        // we let the browser navigate normally.
-        // (no e.preventDefault() so href works)
-      });
-    }
-
-    attachTrackAndNavigate(topBtn);
-    attachTrackAndNavigate(bottomBtn);
-
-    // Also track page view once more (optional) but pixel already did PageView
-    console.log('🔔 Event tracking attached to both JOIN buttons (new pixel & channel)');
-  })();
+        });
+        
+        // Scroll depth tracking (optional extra events)
+        let scrollTracked25 = false, scrollTracked50 = false, scrollTracked75 = false;
+        window.addEventListener('scroll', function() {
+            if (typeof fbq !== 'function') return;
+            const scrollPercent = (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight;
+            if (scrollPercent >= 0.25 && !scrollTracked25) {
+                scrollTracked25 = true;
+                fbq('trackCustom', 'ScrollDepth', { depth_percent: 25, page: 'pankaj_bhardwaj_landing', pixel_id: PIXEL_ID, brand: BRAND_NAME });
+            }
+            if (scrollPercent >= 0.50 && !scrollTracked50) {
+                scrollTracked50 = true;
+                fbq('trackCustom', 'ScrollDepth', { depth_percent: 50, page: 'pankaj_bhardwaj_landing', pixel_id: PIXEL_ID, brand: BRAND_NAME });
+            }
+            if (scrollPercent >= 0.75 && !scrollTracked75) {
+                scrollTracked75 = true;
+                fbq('trackCustom', 'ScrollDepth', { depth_percent: 75, page: 'pankaj_bhardwaj_landing', pixel_id: PIXEL_ID, brand: BRAND_NAME });
+            }
+        });
+        
+        // Time on page tracking
+        let sessionStart = Date.now();
+        window.addEventListener('beforeunload', function() {
+            if (typeof fbq !== 'function') return;
+            const timeSpent = Math.floor((Date.now() - sessionStart) / 1000);
+            if (timeSpent > 5) {
+                fbq('trackCustom', 'TimeOnPage', {
+                    duration_seconds: timeSpent,
+                    page_type: 'Telegram_Subscribe_Official',
+                    pixel_id: PIXEL_ID,
+                    brand: BRAND_NAME
+                });
+            }
+        });
+        
+        console.log('🚀 NEW Pixel Active:', PIXEL_ID);
+        console.log('📊 2 Telegram buttons with 5-event tracking (Lead, Subscribe, Contact, JoinTelegramClick, PankajBhardwajSubscription)');
+        console.log('🔗 Telegram Link:', TELEGRAM_LINK);
+    })();
 </script>
 
-<!-- ensure the new channel link is present in both buttons -->
-<!-- Meta pixel updated to ID: 1563229355472602 -->
-<!-- Telegram link updated to: https://t.me/+xL837aqyPBo5OGQ9 -->
+<!-- Fallback: Ensure fbq never undefined -->
+<script>
+    (function() {
+        if (typeof fbq === 'undefined') {
+            window.fbq = function() {
+                console.warn('Meta Pixel fallback triggered:', arguments);
+            };
+            console.warn('fbq was missing, fallback installed');
+        }
+        
+        // Ensure all Telegram links have security attributes
+        const allTelegramAnchors = document.querySelectorAll('a[href*="t.me"]');
+        allTelegramAnchors.forEach(anchor => {
+            anchor.setAttribute('rel', 'noopener noreferrer');
+            anchor.setAttribute('target', '_blank');
+        });
+        
+        console.log('✅ All Telegram links secured with noopener/noreferrer');
+    })();
+</script>
+
+<!-- Noscript fallback for critical events -->
+<noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1563229355472602&ev=Lead&noscript=1"/>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1563229355472602&ev=Subscribe&noscript=1"/>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1563229355472602&ev=Contact&noscript=1"/>
+</noscript>
 
 </body>
 </html>
