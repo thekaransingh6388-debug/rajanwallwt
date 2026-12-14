@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>PRWalletPay — 12% Extra on Every Deposit</title>
-<meta name="description" content="Deposit karo, 12% extra pao — har mahine. Instant deposits & withdrawals on PRWalletPay." />
+<title>Download — PRWalletPay</title>
 <meta name="theme-color" content="#060a18" />
 
 <!-- Meta Pixel Code -->
@@ -24,215 +23,19 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1214201744363300&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-
-<style>
-  :root{
-    --bg:#060a18; --card:#0e1530;
-    --primary:#7c5cff; --primary-d:#5b3df5; --primary2:#a78bfa;
-    --gold:#ffc043; --gold2:#ff8a00;
-    --text:#eef1fa; --muted:#98a2c0;
-    --line:rgba(255,255,255,.09);
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-    background:var(--bg);color:var(--text);line-height:1.6;
-    -webkit-font-smoothing:antialiased;overflow-x:hidden;
-  }
-  a{color:inherit;text-decoration:none}
-  .container{width:100%;max-width:1000px;margin:0 auto;padding:0 20px}
-
-  /* Buttons */
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    padding:14px 32px;border-radius:12px;font-size:16px;font-weight:600;border:0;cursor:pointer;
-    transition:transform .2s,box-shadow .2s,background .2s,border-color .2s;white-space:nowrap;
-  }
-  .btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-d));color:#fff;box-shadow:0 10px 26px rgba(124,92,255,.35)}
-  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(124,92,255,.5)}
-  .btn-ghost{background:rgba(255,255,255,.04);color:#fff;border:1.5px solid rgba(255,255,255,.22)}
-  .btn-ghost:hover{border-color:var(--primary);background:rgba(124,92,255,.12)}
-  .btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1205;box-shadow:0 10px 26px rgba(255,160,0,.32)}
-  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(255,160,0,.45)}
-
-  /* Header */
-  .header{position:sticky;top:0;z-index:50;background:rgba(6,10,24,.75);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-  .header-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:18px;letter-spacing:-.3px}
-  .logo-mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--primary),#3ddc97)}
-  .logo span{color:var(--primary2)}
-  .header-actions{display:flex;gap:8px}
-  .header-actions .btn{padding:10px 18px;font-size:14px;border-radius:10px}
-
-  /* Hero */
-  .hero{position:relative;padding:64px 0 52px;text-align:center;overflow:hidden}
-  .hero::before{content:"";position:absolute;top:-180px;left:50%;transform:translateX(-50%);width:900px;height:560px;background:radial-gradient(circle,rgba(124,92,255,.28),transparent 65%);pointer-events:none}
-  .hero::after{content:"";position:absolute;bottom:-180px;right:-100px;width:480px;height:480px;background:radial-gradient(circle,rgba(255,170,0,.16),transparent 65%);pointer-events:none}
-  .hero .container{position:relative;z-index:1}
-  .badge{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;font-size:13px;font-weight:600;background:rgba(255,192,67,.12);border:1px solid rgba(255,192,67,.35);color:var(--gold);margin-bottom:20px}
-  .badge .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:pulse 1.6s infinite}
-  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.8)}}
-  .hero h1{font-size:clamp(30px,6vw,56px);line-height:1.08;font-weight:800;letter-spacing:-1.5px;margin-bottom:18px}
-  .grad-gold{background:linear-gradient(135deg,#ffd76e,#ff9a2e);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero p.sub{max-width:560px;margin:0 auto 30px;color:var(--muted);font-size:clamp(15px,2.4vw,17px)}
-  .hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:26px}
-  .chip{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--line);padding:7px 13px;border-radius:999px}
-  .chip i{color:#3ddc97;font-style:normal;font-weight:700}
-
-  /* Section */
-  .section{padding:56px 0}
-  .section-head{text-align:center;max-width:620px;margin:0 auto 36px}
-  .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--primary2);margin-bottom:10px}
-  .section-head h2{font-size:clamp(24px,4.5vw,36px);line-height:1.2;letter-spacing:-1px;font-weight:800;margin-bottom:12px}
-  .section-head p{color:var(--muted);font-size:15.5px}
-
-  /* Steps */
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .step{background:linear-gradient(160deg,var(--card),#0a1024);border:1px solid var(--line);border-radius:16px;padding:24px 20px;transition:.25s}
-  .step:hover{transform:translateY(-4px);border-color:rgba(124,92,255,.5)}
-  .step-num{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:800;font-size:15px;background:rgba(124,92,255,.15);color:var(--primary2);border:1px solid rgba(124,92,255,.3);margin-bottom:14px}
-  .step h3{font-size:16px;margin-bottom:6px;font-weight:700}
-  .step p{color:var(--muted);font-size:14px}
-
-  /* Features */
-  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .feature{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 20px;transition:.25s}
-  .feature:hover{transform:translateY(-4px);border-color:rgba(124,92,255,.45)}
-  .feature .icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:rgba(124,92,255,.14);border:1px solid rgba(124,92,255,.25);margin-bottom:14px}
-  .feature h3{font-size:16px;margin-bottom:6px;font-weight:700}
-  .feature p{color:var(--muted);font-size:14px}
-
-  /* CTA */
-  .cta-box{position:relative;overflow:hidden;text-align:center;background:linear-gradient(150deg,#141a3d,#0a0f26);border:1px solid rgba(124,92,255,.3);border-radius:22px;padding:48px 24px}
-  .cta-box::before{content:"";position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:560px;height:380px;background:radial-gradient(circle,rgba(124,92,255,.35),transparent 65%);pointer-events:none}
-  .cta-box h2{position:relative;font-size:clamp(22px,4.5vw,34px);letter-spacing:-1px;margin-bottom:12px;font-weight:800}
-  .cta-box p{position:relative;color:var(--muted);margin-bottom:26px;font-size:15px}
-  .cta-box .hero-actions{position:relative}
-
-  /* Footer */
-  .footer{border-top:1px solid var(--line);padding:32px 0 100px;text-align:center}
-  .footer p{color:#6b7594;font-size:12.5px;max-width:760px;margin:0 auto}
-
-  /* Sticky mobile CTA */
-  .mobile-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:10px;padding:12px 16px;background:rgba(6,10,24,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
-  .mobile-cta .btn{flex:1;padding:13px 10px;font-size:15px}
-
-  /* Responsive */
-  @media (max-width:860px){
-    .features,.steps{grid-template-columns:1fr}
-    .header-actions{display:none}
-    .mobile-cta{display:flex}
-    .hero{padding:44px 0 36px}
-    .hero-actions .btn{flex:1;min-width:140px}
-    .section{padding:44px 0}
-    .cta-box{padding:36px 18px}
-    .footer{padding-bottom:96px}
-  }
-</style>
 </head>
-<body>
+<body style="margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#060a18;color:#eef1fa;font-family:Arial,sans-serif;text-align:center;padding:24px;box-sizing:border-box;">
 
-<!-- Header -->
-<header class="header">
-  <div class="container header-inner">
-    <a href="https://prwalletpay.com/home" class="logo">
-      <span class="logo-mark">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2" y="6" width="20" height="14" rx="3"/><path d="M2 11h20"/>
-        </svg>
-      </span>
-      PR<span>Wallet</span>Pay
-    </a>
-    <div class="header-actions">
-      <a href="https://prwalletpay.com/home" class="btn btn-ghost">Sign In</a>
-      <a href="https://prwalletpay.com/home" class="btn btn-primary">Register</a>
-    </div>
-  </div>
-</header>
+  <h1 style="font-size:26px;margin:0 0 10px;font-weight:800;letter-spacing:-0.5px;">Deposit Karo, 12% Extra Pao.</h1>
+  <p style="margin:0 0 28px;color:#98a2c0;font-size:15px;">Instant deposits &amp; withdrawals — har mahine 12% bonus.</p>
 
-<!-- Hero -->
-<section class="hero">
-  <div class="container">
-    <span class="badge"><span class="dot"></span> 12% Extra on Every Deposit — Every Month</span>
-    <h1>Deposit Karo.<br><span class="grad-gold">12% Extra</span> Pao. Har Mahine.</h1>
-    <p class="sub">Instant deposits, seamless withdrawals, aur har deposit par automatic <strong>12% bonus</strong> — har mahine.</p>
-    <div class="hero-actions">
-      <a href="https://prwalletpay.com/home" class="btn btn-primary">Register Now →</a>
-      <a href="https://prwalletpay.com/home" class="btn btn-ghost">Sign In</a>
-    </div>
-    <div class="chips">
-      <span class="chip"><i>✓</i> Instant Withdrawals</span>
-      <span class="chip"><i>✓</i> Bank-Grade Security</span>
-      <span class="chip"><i>✓</i> 24×7 Support</span>
-    </div>
-  </div>
-</section>
+  <a href="https://prwalletpay.com/home" id="dlBtn" style="padding:16px 42px;background:linear-gradient(135deg,#ffc043,#ff8a00);color:#1a1205;border-radius:12px;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 10px 26px rgba(255,160,0,.35);">Download Now</a>
 
-<!-- 12% Offer -->
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">The 12% Advantage</span>
-      <h2>Every Deposit. 12% Extra. Automatically.</h2>
-      <p>No forms. No codes. Bas deposit karo aur balance 12% badhta dekho — har mahine.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="step-num">1</div><h3>Deposit Money</h3><p>UPI, bank transfer ya card se funds add karo — 30 second se kam mein.</p></div>
-      <div class="step"><div class="step-num">2</div><h3>Get 12% Extra</h3><p>Har deposit par 12% bonus seedha wallet balance mein credit ho jata hai.</p></div>
-      <div class="step"><div class="step-num">3</div><h3>Use or Withdraw</h3><p>Spend karo, send karo ya withdraw karo — jab chaho, jitna chaho.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- Features -->
-<section class="section">
-  <div class="container">
-    <div class="features">
-      <div class="feature"><div class="icon">⚡</div><h3>Instant Deposits</h3><p>Money moves in seconds — deposit via UPI, withdraw to bank instantly.</p></div>
-      <div class="feature"><div class="icon">🔒</div><h3>Bank-Grade Security</h3><p>256-bit encryption, biometric login aur instant card freeze.</p></div>
-      <div class="feature"><div class="icon">📱</div><h3>Tap to Pay</h3><p>Apple Pay, Google Pay aur single-use virtual cards supported.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- Final CTA -->
-<section class="section">
-  <div class="container">
-    <div class="cta-box">
-      <h2>Ready to earn 12% extra on every rupee?</h2>
-      <p>Join thousands already growing their balance with PRWalletPay.</p>
-      <div class="hero-actions">
-        <a href="https://prwalletpay.com/home" class="btn btn-gold">Register Now →</a>
-        <a href="https://prwalletpay.com/home" class="btn btn-ghost">Sign In</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Footer -->
-<footer class="footer">
-  <div class="container">
-    <p>© 2026 PRWalletPay. 12% bonus terms &amp; conditions apply and may be revised. Deposits are held in your wallet and are not an investment product.</p>
-  </div>
-</footer>
-
-<!-- Sticky mobile CTA -->
-<div class="mobile-cta">
-  <a href="https://prwalletpay.com/home" class="btn btn-ghost">Sign In</a>
-  <a href="https://prwalletpay.com/home" class="btn btn-primary">Register Now</a>
-</div>
-
-<!-- Fire Lead event on Register click -->
-<script>
-  document.querySelectorAll('a').forEach(function (el) {
-    if (el.textContent.indexOf('Register') !== -1) {
-      el.addEventListener('click', function () {
-        if (typeof fbq === 'function') fbq('track', 'Lead');
-      });
-    }
-  });
-</script>
+  <script>
+    document.getElementById('dlBtn').addEventListener('click', function () {
+      if (typeof fbq === 'function') fbq('track', 'Lead');
+    });
+  </script>
 
 </body>
 </html>
